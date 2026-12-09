@@ -1,0 +1,1473 @@
+{
+  "built_at": "2026-12-09T23:15:50Z",
+  "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.13545v1",
+      "title": "Dwarfs in Void Environments (DIVE) II: Stellar-gas kinematics",
+      "abstract": "We present follow-up results from the Dwarfs in Void Environments (DIVE) survey, which obtained optical integral field spectroscopy of $N=17$ void and $N=12$ isolated field dwarf galaxies with stellar masses $10^7 < M_{\\star}/M_{\\odot} < 10^9$. Here, we build on the initial survey results to include new kinematic measurements of both the stellar and warm ionized gas components. We find that while the stellar component is often dispersion-dominated $\\left(\\langle v_{\\rm{rot}}/σ\\rangle_{\\star}\\sim0.81^{+0.02}_{-0.01}\\right)$, the gas component is often rotation-supported $\\left(\\langle v_{\\rm{rot}}/σ\\rangle_{\\rm{gas}}\\sim1.63^{+0.01}_{-0.01}\\right)$. We also find a void dwarf galaxy in which the stellar and ionized gas components are strongly kinematically misaligned (position angle offset $\\sim136^{\\circ}$), suggesting that misalignments in low-mass galaxies are driven primarily by local, rather than large-scale, environmental processes. We find no evidence of correlation between stellar-gas misalignment and global galaxy properties (e.g., stellar mass, star formation rate, stellar kinematic measurements, or warm ionized gas measurements), though we note our results are limited by small number statistics. While future work is still needed to understand the physical drivers of misalignments in isolated low-mass systems, the spatially resolved kinematic measurements presented in this study provide a benchmark for simulations of low-mass galaxies.",
+      "published": "2026-12-08T17:21:49Z",
+      "authors": [
+        "Leonardo A. Barba",
+        "Mithi A. C. de los Reyes",
+        "Dilys Ruan",
+        "Kyle Westfall",
+        "Alyson Brooks"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13545v1",
+      "score": 22,
+      "ai_summary": "We present follow-up results from the Dwarfs in Void Environments (DIVE) survey, which obtained optical integral field spectroscopy of $N=17$ void and $N=12$ isolated field dwarf galaxies with…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13680v1",
+      "title": "Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions",
+      "abstract": "The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content. For decades, only the dispersion along the line of sight has been measurable, which leaves the mass largely degenerate with the anisotropy of the stellar orbits. We aim to derive more precise 3D systemic velocities of these galaxies from the proper motions (PMs) of the fourth Gaia data release (DR4) and published spectroscopic catalogs, and to study the velocity dispersion of the classical dwarf spheroidal galaxies (dSphs) in 3D. We calibrated the DR4 astrometry with quasars, globular clusters, and the dSphs themselves. We ran GetGaia 2.0 on 107 dwarf galaxies, adding line-of-sight velocities ($v_{\\rm los}$) from the literature to its membership model. For the eight classical dSphs, we combined the PMs and the published $v_{\\rm los}$ of their member stars in a star-by-star likelihood. We provide the systemic PMs of 63 dwarf galaxies, with total uncertainties typically 3.3 times smaller than those from DR3, and the systemic $v_{\\rm los}$ of 54 of them. We detect the internal PM dispersion of Fornax, Sculptor, Ursa Minor, and Draco, with radial profiles, and 2D maps for the first three. To our knowledge, these are the first measurements of the PM dispersion of Ursa Minor, and the first that cover the full extent of these galaxies. We also detect its radial component in Ursa Major II. Only Fornax shows a significant anisotropy between the radial and the tangential directions. However, in Fornax, Sculptor, and Ursa Minor the PM dispersion is larger along the major axis than along the minor one, at the 2.7-3.7$σ$ level, as expected if their flattening is supported by velocity anisotropy. Combined with published $v_{\\rm los}$, Gaia DR4 gives access to the velocity dispersions of the nearest dSphs in 3D, without assuming any dynamical model.",
+      "published": "2026-12-08T18:55:36Z",
+      "authors": [
+        "Andrés del Pino",
+        "Alberto M. Martínez-García",
+        "Laura L. Watkins",
+        "Roeland P. van der Marel",
+        "José María Arroyo-Polonio",
+        "Kevin A. McKinnon",
+        "Jairo A. Alzate-Trujillo"
+      ],
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13680v1",
+      "score": 21,
+      "ai_summary": "The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13405v1",
+      "title": "Primeval very low-mass stars and brown dwarfs - IX. Two new transitional brown dwarfs of the Galactic halo",
+      "abstract": "CWISE J011552.59-454814.1 (J0115-45) and CWISE J021059.50-395414.2 (J0210-39) are high proper motion ultracool dwarf candidates identified by Karpov et al. Their proper motions, combined with photometric distances, implied extremely high tangential velocities suggestive of Galactic halo membership. Metal-poor L dwarfs have bluer near-infrared colours than solar-metallicity field dwarfs, so the photometric spectral types and distances of such candidates can be systematically biased, and spectroscopic confirmation is required. We obtained 950-2470 nm spectra of both objects. They show enhanced collision-induced H_2 absorption and a suppressed K-band continuum, which are characteristic of subsolar metallicity. We classify them as esdL7 and sdL8 subdwarfs, with spectrophotometric distances of 59[+/-7] and 47[+/-6] pc and tangential velocities of 294[+36/-34] and 159[+22/-20] km/s. Their space velocities confirm J0115-45 as a halo member and indicate that J0210-39 is a probable halo member, although thick-disc membership cannot be ruled out. Comparison with the SAND model atmospheres yields T_eff = 1800 and 1700 K and [Fe/H] = -1.5 and -0.85, respectively. Evolutionary models give masses of 0.0805[+/-0.0010] and 0.077[+/-0.002] M_Sun, just below the metallicity-dependent steady hydrogen-burning minimum mass. This adds two metal-poor transitional brown dwarfs to the small sample of objects in the substellar subdwarf gap.",
+      "published": "2026-12-08T15:52:51Z",
+      "authors": [
+        "Z. H. Zhang",
+        "F. Navarete",
+        "M. C. Galvez-Ortiz",
+        "M. R. Huang",
+        "H. R. A. Jones",
+        "L. Wang",
+        "P. Cruz",
+        "Z. Guo",
+        "J. Osses",
+        "A. J. Burgasser"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13405v1",
+      "score": 21,
+      "ai_summary": "Metal-poor L dwarfs have bluer near-infrared colours than solar-metallicity field dwarfs, so the photometric spectral types and distances of such candidates can be systematically biased, and…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13539v1",
+      "title": "Euclid: Counteracting dynamical-friction-driven inspiral of globular clusters in local Universe dwarf galaxies",
+      "abstract": "The long-standing timing problem in Fornax dwarf galaxy highlights an apparent mismatch between the observed locations of globular clusters (GCs) and their expected orbital decay through dynamical friction. Using the unprecedented statistics provided by Euclid, we investigate whether this problem is specific to the Fornax dwarf galaxy or widespread among dwarf galaxies in the local Universe. We use Euclid Early Release Observations of $\\sim 4500$ GCs in dwarf galaxies in the Fornax and Perseus galaxy clusters and integrate their orbits including dynamical friction. We further reconstruct the Perseus GC population back to $z=3$ using realistic evolving dwarf galaxy potentials. We find that the timing problem affects $56\\%$ and $35\\%$ of dwarf galaxies in the Fornax and Perseus clusters, respectively, and remains after relaxing assumptions on GC distances, orbital eccentricities, and halo masses. Reconstructing the Perseus GC orbits back to $z=3$ places them at several kiloparsecs from their host centres, where conditions are unfavourable for massive cluster formation, and well beyond the GC formation regions predicted by cosmological simulations and traced by compact star-forming regions observed with the James Webb Space Telescope. An ex situ origin may alleviate this discrepancy, but mergers alone cannot reproduce the observed GC populations, implying that a substantial fraction of GCs have formed in situ and survived dynamical friction. Our results thus point to the need for additional processes that modify GC orbital evolution and connect their compact formation sites at high redshift to the extended GC populations observed in the local Universe.",
+      "published": "2026-12-08T17:18:24Z",
+      "authors": [
+        "P. Boldrini",
+        "T. Saifollahi",
+        "A. Claeyssens",
+        "A. Lançon",
+        "G. van de Ven",
+        "S. S. Larsen",
+        "M. Hilker",
+        "K. Voggel",
+        "N. Hoyer",
+        "M. Urbano",
+        "M. Poulain",
+        "S. de Nicola",
+        "S. Martocchia",
+        "M. Baes",
+        "J. Román",
+        "E. Saremi",
+        "F. Annibali",
+        "Michele Cantiello",
+        "A. Ferré-Mateu",
+        "D. Massari",
+        "J. D. Sakowska",
+        "D. Martínez-Delgado",
+        "J. Junais",
+        "F. R. Marleau",
+        "B. Altieri",
+        "S. Andreon",
+        "N. Auricchio",
+        "C. Baccigalupi",
+        "M. Baldi",
+        "S. Bardelli",
+        "P. Battaglia",
+        "A. Biviano",
+        "E. Branchini",
+        "M. Brescia",
+        "S. Camera",
+        "G. Cañas-Herrera",
+        "V. Capobianco",
+        "C. Carbone",
+        "M. Castellano",
+        "G. Castignani",
+        "S. Cavuoti",
+        "K. C. Chambers",
+        "A. Cimatti",
+        "C. Colodro-Conde",
+        "G. Congedo",
+        "L. Conversi",
+        "Y. Copin",
+        "H. M. Courtois",
+        "M. Cropper",
+        "A. Da Silva",
+        "H. Degaudenzi",
+        "G. De Lucia",
+        "H. Dole",
+        "F. Dubath",
+        "C. A. J. Duncan",
+        "X. Dupac",
+        "M. Farina",
+        "F. Faustini",
+        "S. Ferriol",
+        "M. Frailis",
+        "E. Franceschi",
+        "M. Fumana",
+        "L. Gabarra",
+        "S. Galeotta",
+        "K. George",
+        "C. Giocoli",
+        "J. Gracia-Carpio",
+        "A. Grazian",
+        "F. Grupp",
+        "W. G. Hartley",
+        "S. V. H. Haugan",
+        "S. Hemmati",
+        "W. Holmes",
+        "I. M. Hook",
+        "F. Hormuth",
+        "A. Hornstrup",
+        "K. Jahnke",
+        "M. Jhabvala",
+        "S. Kermiche",
+        "A. Kiessling",
+        "B. Kubik",
+        "M. Kümmel",
+        "M. Kunz",
+        "H. Kurki-Suonio",
+        "A. M. C. Le Brun",
+        "S. Ligori",
+        "P. B. Lilje",
+        "V. Lindholm",
+        "I. Lloro",
+        "M. Magliocchetti",
+        "G. Mainetti",
+        "O. Mansutti",
+        "S. Marcin",
+        "O. Marggraf",
+        "M. Martinelli",
+        "N. Martinet",
+        "F. Marulli",
+        "R. J. Massey",
+        "N. Mauri",
+        "S. Maurogordato",
+        "E. Medinaceli",
+        "S. Mei",
+        "M. Meneghetti",
+        "E. Merlin",
+        "G. Meylan",
+        "P. Monaco",
+        "A. Mora",
+        "M. Moresco",
+        "C. Moretti",
+        "L. Moscardini",
+        "C. Neissner",
+        "S. -M. Niemi",
+        "C. Padilla",
+        "S. Paltani",
+        "F. Pasian",
+        "W. J. Percival",
+        "V. Pettorino",
+        "A. Pezzotta",
+        "G. Polenta",
+        "M. Poncet",
+        "L. A. Popa",
+        "F. Raison",
+        "A. Renzi",
+        "J. Rhodes",
+        "G. Riccio",
+        "I. Risso",
+        "F. Rizzo",
+        "E. Romelli",
+        "M. Roncarelli",
+        "B. Rusholme",
+        "R. Saglia",
+        "Z. Sakr",
+        "D. Sapone",
+        "B. Sartoris",
+        "M. Schirmer",
+        "P. Schneider",
+        "A. Secroun",
+        "E. Sihvola",
+        "C. Sirignano",
+        "G. Sirri",
+        "L. Stanco",
+        "P. Tallada-Crespí",
+        "A. N. Taylor",
+        "I. Tereno",
+        "S. Toft",
+        "R. Toledo-Moreo",
+        "F. Torradeflot",
+        "I. Tutusaus",
+        "J. Valiviita",
+        "T. Vassallo",
+        "Y. Wang",
+        "J. Weller",
+        "G. Zamorani",
+        "F. M. Zerbi",
+        "I. A. Zinchenko",
+        "E. Zucca",
+        "C. M. Gutierrez",
+        "K. Tanidis",
+        "D. Scott"
+      ],
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13539v1",
+      "score": 19,
+      "ai_summary": "Reconstructing the Perseus GC orbits back to $z=3$ places them at several kiloparsecs from their host centres, where conditions are unfavourable for massive cluster formation, and well beyond the…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13602v1",
+      "title": "Kinematic misalignment between the stars and gas in morphologically identified merger remnants: a MaNGA study of early-type galaxies in Stripe 82",
+      "abstract": "Morphologically identified merger remnants provide a unique opportunity to investigate the impact of galaxy mergers on the stellar and gas kinematics of early-type galaxies (ETGs). We present an SDSS-IV MaNGA integral-field spectroscopic (IFS) study of 53 merger remnants selected from the deep Stripe 82 imaging survey. Combining deep optical imaging with spatially resolved stellar and ionised-gas kinematics, we investigate the connection between merger features, star-gas kinematic (mis)alignment, star formation, and environment. We find that of the 53 ETGs, 42 have reliable position angle (PA) estimates, and 26 (62 +/- 8%) show significant kinematic misalignment (Delta PA > 30 deg). Comparing merger-feature lifetimes with misalignment timescales from cosmological simulations, we find comparable timescales (~1 Gyr for minor and ~2.3 Gyr for major mergers), suggesting that misaligned gas acquired during mergers can persist throughout the lifetime of remnant features, potentially explaining the high fraction (62 +/- 8%) of merger remnants exhibiting star-gas kinematic misalignment. Shell galaxies constitute the largest subclass (30/42), with 19 (63 +/- 9%) showing kinematic misalignment. Other features, including stellar streams and plumes, dust lanes, X-shaped structures, isophotal twisting, and disky isophotes, exhibit both aligned and misaligned kinematics, highlighting diverse merger histories and gas acquisition pathways. The galaxies span the star-forming, green valley, and quenched regions of the sSFR-M* plane, with the largest fraction being quenched, while most reside in intermediate-density environments. Our results show that combining deep optical imaging with IFS connects observable merger remnants with the kinematic signatures of past interactions, providing new constraints on the assembly history of ETGs.",
+      "published": "2026-12-08T17:59:08Z",
+      "authors": [
+        "Saili Keshri",
+        "Sudhanshu Barway",
+        "Gourab Giri",
+        "Somak Raychaudhury"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13602v1",
+      "score": 12,
+      "ai_summary": "The galaxies span the star-forming, green valley, and quenched regions of the sSFR-M* plane, with the largest fraction being quenched, while most reside in intermediate-density environments."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13301v1",
+      "title": "Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo",
+      "abstract": "Stellar streams are faint elongated structures consisting of tidal debris from disrupted globular clusters and dwarf galaxies. We report the discovery of 10 new stream candidates in the Milky Way halo, identified through the application of a matched filter to $1400\\text{ deg}^2$ of Euclid DR1 southern data in $I_E$ and $I_E-H_E$; we also recover five and extend two known streams. The new candidates lie at distances ranging from 11 to 37 kpc, with Poisson significances between 5.8 and 11.3 and surface brightnesses between 33.5 and 36.1 mag arcsec$^{-2}$ in $I_E$. Some of these may extend known streams, one lies near the Large Magellanic Cloud, and two exhibit kinked tracks. With only a tenth of its final area, Euclid already reveals a population of extremely faint stream candidates, a preview of what the full survey will find.",
+      "published": "2026-12-08T14:43:30Z",
+      "authors": [
+        "M. Pelissier",
+        "P. S. Ferguson",
+        "A. Pai",
+        "M. Kuna",
+        "A. Drlica-Wagner",
+        "J. F. Macias-Perez",
+        "D. Maurin",
+        "N. Shipp",
+        "W. Cerny",
+        "C. Baccigalupi",
+        "R. Bender",
+        "A. Biviano",
+        "M. Brescia",
+        "V. Capobianco",
+        "C. Carbone",
+        "M. Castellano",
+        "A. Cimatti",
+        "C. Colodro-Conde",
+        "G. Congedo",
+        "C. J. Conselice",
+        "L. Conversi",
+        "J. -C. Cuillandre",
+        "C. Dolding",
+        "R. Farinelli",
+        "S. Ferriol",
+        "F. Finelli",
+        "N. Fourmanoit",
+        "E. Franceschi",
+        "L. Gabarra",
+        "F. Grupp",
+        "S. V. H. Haugan",
+        "S. Hemmati",
+        "H. Hoekstra",
+        "K. Jahnke",
+        "M. Jhabvala",
+        "B. Kubik",
+        "M. Kunz",
+        "S. Ligori",
+        "P. B. Lilje",
+        "M. Magliocchetti",
+        "E. Medinaceli",
+        "G. Meylan",
+        "A. Mora",
+        "F. Pasian",
+        "W. J. Percival",
+        "M. Poncet",
+        "L. A. Popa",
+        "A. Renzi",
+        "F. Rizzo",
+        "R. Saglia",
+        "P. Schneider",
+        "P. Tallada-Crespí",
+        "S. Toft",
+        "R. Toledo-Moreo",
+        "J. Valiviita",
+        "T. Vassallo",
+        "Y. Wang",
+        "J. Weller",
+        "J. García-Bellido",
+        "K. Tanidis"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13301v1",
+      "score": 12,
+      "ai_summary": "Stellar streams are faint elongated structures consisting of tidal debris from disrupted globular clusters and dwarf galaxies."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12200v1",
+      "title": "A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect",
+      "abstract": "Astrophysical feedback suppresses matter clustering, making it a major systematic in weak-lensing cosmology. Independent baryon tracers - including X-rays, the Sunyaev-Zel'dovich (SZ) effects, and fast radio burst (FRB) dispersion measures (DMs) - probe complementary halo masses and redshifts, offering a route to constrain feedback across a broad range of environments. However, combining probes without first establishing that they can be described by a shared set of parameters (cross-sample consistency) risks biasing joint constraints. Therefore, we build a statistical framework for assessing cross-sample consistency and apply it to FRB DMs and kinematic SZ (kSZ) measurements, with X-ray gas mass fractions as independent held-out tests. We find that the kSZ measurement of luminous red galaxies (LRGs) shows mild tension with the rest of the probes: despite being adequately described by analytic baryonification models on their own, their kSZ amplitude is $\\sim 2.3σ$ lower than predicted by the other probes, favoring stronger feedback. Excluding LRGs from the joint inference and combining the consistent datasets, we infer a 4-12% reduction in the matter-power-spectrum at $k=1\\,h\\,\\mathrm{Mpc}^{-1}$ relative to a dark-matter only universe and gas mass fraction of $f_\\mathrm{gas,500c} = 3.7 \\pm 1.5$% in $M_\\mathrm{500c} =10^{13.5}\\,M_\\odot\\,h^{-1}$ halos. This work establishes cross-sample consistency testing as a critical prerequisite for robust multi-probe inference and our framework provides a principled way to identify which datasets can be combined reliably. The mild difference in apparent feedback strength between probes identified by this framework, which may reflect a dependence of halo gas content on the selected galaxy population, motivates further tests of the measurement pipelines and of the flexibility of baryonification and halo occupation models.",
+      "published": "2026-12-07T23:17:27Z",
+      "authors": [
+        "Kritti Sharma",
+        "Elisabeth Krause",
+        "Simone Ferraro",
+        "Boryana Hadzhiyska",
+        "Dhayaa Anbajagane",
+        "Pranjal R. S.",
+        "Daisuke Nagai",
+        "Frank J. Qu",
+        "Bernardita Ried Guachalla",
+        "Emmanuel Schaan",
+        "Aurel Schneider",
+        "Vikram Ravi",
+        "Samuel McCarty",
+        "Liam Connor"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12200v1",
+      "score": 12,
+      "ai_summary": "Independent baryon tracers - including X-rays, the Sunyaev-Zel'dovich (SZ) effects, and fast radio burst (FRB) dispersion measures (DMs) - probe complementary halo masses and redshifts, offering a…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13698v1",
+      "title": "Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone",
+      "abstract": "Chevron-like overdensities in the radial phase-space $(r,v_{r})$ of the Milky Way's kinematic halo have been attributed either to phase-mixed merger debris or to resonant trapping by a decelerating bar. Using the Gaia Radial Velocity Spectrograph (RVS) sample with XP metallicities in the radial range $r\\in[4,16]$~\\kpc, we quantify the asymmetry of the chevrons comprising stars with low angular momentum ($|L_{z}|<500$~\\kpc~\\kms) about $v_{r}=0$ with a noise-debiased global causticality $C$. Prograde chevrons are asymmetric ($C=0.54\\pm0.02$), with more stars with $v_{r}<0$, whereas retrograde chevrons are symmetric ($C=0.10\\pm0.08$). The asymmetry is carried by metal-rich prograde stars ($-1<{\\feh}<-0.25$, $C\\approx0.8$), while metal-poor chevrons are symmetric for both prograde and retrograde stars. In N-body simulations of an ancient Gaia-Sausage-Enceladus (GSE)-like merger, with and without a recent Virgo Radial Merger (VRM)-like merger, the asymmetry of the debris and the perturbed host decays to $C\\lesssim0.1$ within $\\sim2$--$3$~Gyr of each merger. Mergers therefore account for the symmetric chevrons but cannot sustain the prograde asymmetry. In test-particle simulations, only a bar forming with a high initial pattern speed and decelerating slowly ($η\\approx0.003$) produces significant asymmetric chevrons, while steadily rotating and rapidly decelerating bars form much weaker asymmetric chevrons. We suggest that the symmetric chevrons are related to phase-mixed accreted debris, while the asymmetric prograde chevrons are formed by heated in-situ stars trapped by the decelerating bar. The asymmetry then constrains the bar's history and does not require a recent merger. However, the predicted asymmetry is weaker than observed, and the predicted retrograde resonant chevron is not observed.",
+      "published": "2026-12-08T18:59:47Z",
+      "authors": [
+        "Hai Zhu",
+        "Juntai Shen",
+        "Rui Guo",
+        "Iulia T. Simion",
+        "Xiang-Xiang Xue",
+        "Vasily Belokurov"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13698v1",
+      "score": 9,
+      "ai_summary": "Chevron-like overdensities in the radial phase-space $(r,v_{r})$ of the Milky Way's kinematic halo have been attributed either to phase-mixed merger debris or to resonant trapping by a…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13648v1",
+      "title": "On the prospect of identifying primordial black hole mergers in cosmic voids",
+      "abstract": "Next-generation ground-based gravitational wave detectors will be able to localise merger events to volumes small enough that they can be associated to cosmic voids in low-redshift galaxy catalogues. Since voids are underdense regions where galaxies are scarce, astrophysical black hole binary and neutron star binary merger rates are expected to be suppressed. Primordial black holes, meanwhile, are expected to follow the dark matter distribution which is less suppressed within cosmic voids than galaxies. This provides an opportunity to distinguish between astrophysical and primordial merger channels. Focusing on mass ranges where it is difficult to unambiguously distinguish between populations at low redshift, we show that any detection of a gravitational wave event that can be associated to a cosmic void would be disfavoured by astrophysical channels. Meanwhile, up to a few primordial black hole mergers per 10 years can be consistent with current observational constraints on their abundance.",
+      "published": "2026-12-08T18:33:41Z",
+      "authors": [
+        "Titouan Lazeyras",
+        "Philippa S. Cole"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13648v1",
+      "score": 8,
+      "ai_summary": "Primordial black holes, meanwhile, are expected to follow the dark matter distribution which is less suppressed within cosmic voids than galaxies."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13562v1",
+      "title": "Excluding not-quite-primordial black holes as seeds of Little Red Dots",
+      "abstract": "It has recently been proposed that the Little Red Dots (LRDs) seen by JWST could originate from not-quite-primordial black holes (NQPBHs) formed at $z\\gtrsim200$ in the halos of an enhanced small-scale curvature spectrum. Going beyond some simplifying assumptions of the original proposal, we show that placing a black hole in most LRD hosts requires an enhancement that exceeds the bounds from early reionisation and ultrafaint-dwarf heating. Only a very narrow log-normal peak is close to the bounds, while the broader broken power laws typical of enhanced spectra are firmly excluded.",
+      "published": "2026-12-08T17:31:29Z",
+      "authors": [
+        "Antonio J. Iovino",
+        "Gabriele Perna",
+        "Juan Urrutia"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13562v1",
+      "score": 8,
+      "ai_summary": "It has recently been proposed that the Little Red Dots (LRDs) seen by JWST could originate from not-quite-primordial black holes (NQPBHs) formed at $z\\gtrsim200$ in the halos of an enhanced…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13465v1",
+      "title": "Measuring Black Hole Spins: Complementary Approaches Across the Electromagnetic and Gravitational-Wave Spectra",
+      "abstract": "Spin is a fundamental parameter of astrophysical black holes and one of the most informative quantities for linking their formation, growth, and evolution to their surrounding environments. In this Editorial, we introduce the six contributions to this Special Issue and outline why black hole spin matters, what each observational method is sensitive to, where the present measurements appear to agree or differ, and which systematic effects currently limit their interpretation. X-ray spectral analyses constrain spin in stellar-mass and supermassive black holes, typically assuming a geometrically thin, optically thick accretion disk. Gravitational waves constrain component spins and remnant spins in compact-binary mergers. Current observations predominantly sample stellar-mass binaries and already include mergers that produce intermediate-mass remnants. Future instruments will extend spin measurements across a wider intermediate-mass range and to massive black hole binaries. Radio observations, via very long baseline interferometry, have imaged horizon-scale emission and polarization of supermassive black holes surrounded by radiatively inefficient accretion flows. For magnetically arrested disk models, existing observations marginally disfavor low spin values for M87*, and future interferometric arrays are expected to provide tighter constraints on the spins of both M87* and Sgr~A*. X-ray studies often find high spins in accreting black holes, whereas for merging stellar-mass binaries the population distribution of the effective inspiral spin inferred from gravitational waves peaks near zero. Together, these methods can connect the spins of individual black holes to the histories of distinct populations.",
+      "published": "2026-12-08T16:24:50Z",
+      "authors": [
+        "Alejandro Cárdenas-Avendaño",
+        "Javier A. García",
+        "Delilah E. A. Gates",
+        "George N. Wong"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA",
+        "gr-qc"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13465v1",
+      "score": 8,
+      "ai_summary": "Spin is a fundamental parameter of astrophysical black holes and one of the most informative quantities for linking their formation, growth, and evolution to their surrounding environments."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12920v1",
+      "title": "Born to run: early-stage proto-brown dwarfs in $ρ$ Oph",
+      "abstract": "We present a near-infrared spectro-imaging survey using ERIS/SPIFFIER at the Very Large Telescope of nine young, faint Class 0/I brown dwarf and planetary-mass objects in the $ρ$ Ophiuchi Cloud Complex. The targets span Lynds Dark Nebulae with different gas densities, cloud structures, and star-formation activity, enabling an initial assessment of environmental effects on sub-stellar formation and early evolution. All targets show signatures of youth as evidenced by H$_{2}$ molecular outflows, [Fe~II] atomic jets, strong accretion and outflow activity, and high jet efficiencies. A strong negative correlation is found between the jet efficiencies and the bolometric luminosities among proto-brown dwarfs but is completely absent in the low-mass protostars. We identify the first simultaneous observation of a collimated, high-velocity jet overlapped on a wide-angle, low-velocity outflow, towards a proto-brown dwarf. The strong asymmetry of both components suggests the presence of a warped disc. Comparing the accretion properties of proto-brown dwarfs with protostars shows a relatively flat accretion-rate-luminosity relation, which supports a formation scenario via disc fragmentation. A notable case is ISO-Oph 150 that exhibits physical properties consistent with the disc fragmentation model. Objects located near relatively massive B/Be stars show spectra dominated by ionized lines, with ionized emission much stronger than standard jet/outflow and accretion diagnostics. These are probably cases of externally heated dense proto-brown dwarf cores that may have formed via photo-erosion. Our results highlight the importance of combining spectro-imaging diagnostics with competing formation scenarios to constrain the origin of sub-stellar and isolated planetary-mass objects.",
+      "published": "2026-12-08T10:57:05Z",
+      "authors": [
+        "B. Riaz",
+        "S. Goodwin",
+        "D. Stamatellos"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12920v1",
+      "score": 8,
+      "ai_summary": "We present a near-infrared spectro-imaging survey using ERIS/SPIFFIER at the Very Large Telescope of nine young, faint Class 0/I brown dwarf and planetary-mass objects in the $ρ$ Ophiuchi Cloud…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12867v1",
+      "title": "The Role of Accretion Feedback in Common Envelope Evolution",
+      "abstract": "The common-envelope (CE) phase is a crucial but poorly understood stage in binary evolution, acting as a key formation pathway for close binaries and gravitational-wave sources. In this paper, we conduct one-dimensional hydrodynamical simulations using MESA to model CE evolution in a binary initially containing a $1.4 M_\\odot$ neutron star and a $12 M_\\odot$ zero-age main-sequence star. We model the orbital evolution using a drag-force prescription and prescribe accretion feedback (AF) based on a reference accretion rate inferred from the local flow, with hydrogen and helium recombination included in the equation of state. AF initially heats and expands the gas surrounding the neutron star, thereby reducing the local density, accretion rate, and hydrodynamic drag. Our eight-model sequence shows that this coupling can slow the inspiral while reducing the total heat deposited in the envelope. Six years into the simulated CE evolution, the orbital separation in the intermediate-feedback model is nearly five times that in the no-feedback model, although including the transfer of orbital angular momentum to the envelope could change this ratio. Accretion initially raises the cumulative heat input, but by this age the reduction in drag heating exceeds the added accretion heat. AF thus links accretion heating to subsequent orbital dissipation through its effect on the envelope's structure.",
+      "published": "2026-12-08T10:12:38Z",
+      "authors": [
+        "Ze-Lin Wei",
+        "Yong Shao",
+        "Yu-Dong Nie",
+        "Xiang-Dong Li"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12867v1",
+      "score": 8,
+      "ai_summary": "Six years into the simulated CE evolution, the orbital separation in the intermediate-feedback model is nearly five times that in the no-feedback model, although including the transfer of orbital…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13696v1",
+      "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+      "abstract": "We develop linear cosmological perturbation theory for slow first-order phase transitions, in which the randomness of bubble nucleation sources the density and metric perturbations. We average the linearised Einstein and energy-momentum conservation equations over comoving spherical volumes and solve them for each nucleation history. The walls carry energy across the boundary of these volumes, a contribution that earlier semi-analytical calculations left out. After the walls collide, we bracket their evolution between free streaming and instant thermalisation. We reconstruct the curvature power spectrum as a broken power law and compute the abundance of primordial black holes, comparing each nucleation history, at the scale where its compaction peaks, with a threshold set by the shape of its profile.",
+      "published": "2026-12-08T18:59:35Z",
+      "authors": [
+        "Yann Gouttenoire",
+        "Marek Lewicki",
+        "Piotr Toczek",
+        "Ville Vaskonen"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13696v1",
+      "score": 7,
+      "ai_summary": "We reconstruct the curvature power spectrum as a broken power law and compute the abundance of primordial black holes, comparing each nucleation history, at the scale where its compaction peaks,…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13063v1",
+      "title": "Lorentz invariance violation search with flaring active galactic nuclei observations of the first Large-Sized Telescope of CTAO",
+      "abstract": "Rapid variability in very-high-energy (VHE) astrophysical sources-such as pulsars, gamma-ray bursts (GRBs), and flaring active galactic nuclei (AGN)-provides a way to probe potential violations of Lorentz invariance (LIV). These effects can be explored through measurements of time delays in the arrival of VHE photons. However, a significant source of uncertainty arises from delays unrelated to LIV that may be introduced by some intrinsic emission processes within the sources. To mitigate this limitation, we aim to combine observations from multiple sources, located at different redshifts. In this work, we present the results of a uniform analysis applied to all AGN observations obtained with the first Large-Sized Telescope of the forthcoming Cherenkov Telescope Array Observatory (CTAO). Our study includes a systematic search for intra-night variability in archival datasets corresponding to nights with significant excess detections among selected targets. By combining these observations, we place constraints on the characteristic energy scales at which deterministic or stochastic LIV effects may occur.",
+      "published": "2026-12-08T12:24:49Z",
+      "authors": [
+        "Cyann Plard",
+        "Sami Caroff"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13063v1",
+      "score": 7,
+      "ai_summary": "Rapid variability in very-high-energy (VHE) astrophysical sources-such as pulsars, gamma-ray bursts (GRBs), and flaring active galactic nuclei (AGN)-provides a way to probe potential violations of…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13695v1",
+      "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+      "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $β/H_\\star\\lesssim5$--$8$ around the electroweak scale.",
+      "published": "2026-12-08T18:59:28Z",
+      "authors": [
+        "Yann Gouttenoire",
+        "Marek Lewicki",
+        "Piotr Toczek",
+        "Ville Vaskonen"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13695v1",
+      "score": 6,
+      "ai_summary": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13688v1",
+      "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+      "abstract": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the simple case of spin-aligned, quasi-circular systems, including a limited set of higher harmonics in the waveforms. We inject numerical relativity (NR) surrogate waveforms taken as a reference and recover with various state-of-the art Fourier-domain waveform templates.. We use both Bayesian parameter esimation and approximate estimations of the biases. Significant biases are found to be common with the waveform templates tested, with a strong dependency on total mass, heavier systems being more merger-dominated on top of having a higher signal-to-noise ratio. For a smaller set of high-mass systems with short merger-dominated signals, we also inject NR simulations and recover with an NR surrogate in the time domain; we obtain biases that are significantly reduced, but still non-negligible at the high-mass end of our test. We find that a mismatch-based approximate measure of the importance of biases to be typically pessimistic, but sometimes saturated. We highlight the interplay between systematics and multimodalities in the sky posteriors: systematic errors can reverse the hierarchy between modes in the sky, leading to biased posteriors favoring the wrong sky mode.",
+      "published": "2026-12-08T18:58:03Z",
+      "authors": [
+        "Sylvain Marsat"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13688v1",
+      "score": 6,
+      "ai_summary": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12280v1",
+      "title": "The Sydney Radio Star Catalogue version 2.0: light curves and circular polarisation for 2000+ radio stars",
+      "abstract": "We present a new release of the Sydney Radio Star Catalogue, a catalogue of radio stars detected at frequencies up to 20 GHz. The new version contains 2 099 stars, more than doubling the number of stars in the previous version, which contained 865 stars. We include both radio detections and non-detections in this release of the catalogue. This means that there are now 11 122 Stokes I detections of the 2 099 radio stars, 1 963 variability measurements, and a further 56 594 upper limits from ASKAP detections where a star was not detected. The newly included stars were identified previously in the literature, by cross-matching with large sky radio surveys against known star catalogues, by variability and by circular polarisation. Where available, we now include ASKAP circular polarisation (Stokes V) detections (794 of the 2 099 stars) and non-detections. We find that 207 of the stars are in the Scorpius-Centaurus Association, providing an age estimate for those stars. The new release of the Sydney Radio Star catalogue is available at radiostars.org.",
+      "published": "2026-12-08T01:12:53Z",
+      "authors": [
+        "Laura N. Driessen",
+        "Tara Murphy",
+        "David L. Kaplan",
+        "Emil Lenc",
+        "Liroy Lourenço",
+        "Joshua Pritchard",
+        "Kovi Rose",
+        "Mary Rose Williams"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12280v1",
+      "score": 6,
+      "ai_summary": "This means that there are now 11 122 Stokes I detections of the 2 099 radio stars, 1 963 variability measurements, and a further 56 594 upper limits from ASKAP detections where a star was not…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13677v1",
+      "title": "One Event, Many Interpretations: Dark Matter Scenarios for the LZ High Energy Nuclear Recoil",
+      "abstract": "The LUX-ZEPLIN (LZ) Collaboration has recently reported a single high-energy nuclear recoil event, LZ230616, at $T_\\mathcal{N}= 248 \\pm 23 \\rm{(stat)} \\pm 23 \\rm{(sys)}$ keV, with no accompanying excess at lower recoil energies. We interpret this event in terms of spin-1/2 dark matter (DM) scattering off xenon nuclei. We perform a comprehensive analysis considering the possibility of: 1) elastic, 2) endothermic inelastic and 3) exothermic inelastic scattering. In each case we further consider the possibility of scattering happening through a heavy mediator such as: a) scalar, b) vector, c) pseudoscalar and d) axial-vector. Using a binned likelihood constructed from the public LZ data and the Feldman-Cousins approach, we determine the $90\\%$ CL confidence regions and the local significance of each scenario. For elastic scattering, the steeply falling recoil spectra of the coherent scalar and vector interactions disfavor a DM interpretation of the event at any DM mass. In contrast, the pseudoscalar and axial-vector interactions, whose momentum and spin dependence suppress low-energy recoils, provide a viable DM interpretation of the event, with local significances reaching up to $2.9σ$ and $2.6σ$, respectively. Inelastic scattering kinematically suppresses low-energy recoils and can accommodate the observed event for all four mediators, with local significances up to $3.6σ$. For the scalar and vector mediators, such an interpretation requires mass splittings of $|δ|\\gtrsim 80$-$100$ keV, whereas for the spin-dependent interactions the data favor a DM interpretation across the entire kinematically accessible range of mass splittings considered. Finally, we examine tree-level inelastic scattering as well as loop-induced elastic scattering mediated by the Standard Model Higgs and $Z$ bosons, finding viable DM interpretations of the event.",
+      "published": "2026-12-08T18:55:00Z",
+      "authors": [
+        "Ayan Chattaraj",
+        "Anirban Majumdar",
+        "Dimitrios K. Papoulias",
+        "Rahul Srivastava"
+      ],
+      "cats": [
+        "hep-ph",
+        "astro-ph.CO",
+        "hep-ex"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13677v1",
+      "score": 5,
+      "ai_summary": "We interpret this event in terms of spin-1/2 dark matter (DM) scattering off xenon nuclei."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13661v1",
+      "title": "Ages and metallicities of Globular Clusters in NGC 4258 using GTC/OSIRIS spectra",
+      "abstract": "We present the results of an optical spectroscopic analysis of globular cluster (GC) candidates in the nearby spiral galaxy NGC~4258, located at a distance of 7.57~Mpc. The spectra were obtained in multi-object spectroscopy mode using the OSIRIS instrument on the 10.4~m Gran Telescopio Canarias (GTC), at a spectral resolution of $R \\sim 1000$. Objects with continuum signal-to-noise ratio $>10$ were analyzed, and those with radial velocities in the range $300 \\lesssim v_{\\mathrm{obs}} \\lesssim 750$~km~s$^{-1}$ were considered members of NGC~4258. We identify 24 objects as classical GCs, with ages $>10$~Gyr and metallicities $-2.1 < \\mathrm{[Fe/H]} < -0.1$, while the remaining 10 are classified as intermediate-age clusters, with ages between 1 and 7.5~Gyr. The resulting age-metallicity distribution is consistent with those observed in GC systems of other spiral galaxies, such as the Milky Way and M31. We combine our measurements with age and metallicity data for GC systems in nearby spiral galaxies ($\\lesssim 18$~Mpc), derived using similar methodologies, to investigate GC formation and evolution within a cosmological framework. We find that metal-poor GCs ([Fe/H] $< -1$) formed up to $\\sim$6~Gyr after the onset of GC formation, whereas clusters younger than 8~Gyr are predominantly metal-rich. Our results support a scenario in which GC formation in spiral galaxies proceeds over extended timescales, with metal-poor clusters tracing early assembly processes and younger populations reflecting more recent, metal-enriched star formation.",
+      "published": "2026-12-08T18:42:00Z",
+      "authors": [
+        "Luis Lomelí-Núñez",
+        "Rosa A. González-Lópezlira",
+        "B. Cuevas-Otahola",
+        "J. A.",
+        "Alzate-Trujillo",
+        "Y. D. Mayya",
+        "A. Cortesi",
+        "V. M. A. Gómez-González",
+        "Vasiliki Fragkou",
+        "Lino H. Rodríguez-Merino",
+        "P. A. Ovando"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13661v1",
+      "score": 5,
+      "ai_summary": "The resulting age-metallicity distribution is consistent with those observed in GC systems of other spiral galaxies, such as the Milky Way and M31."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12942v1",
+      "title": "The efficiency of energy release in super-Eddington accretion flows",
+      "abstract": "The slim-disk model predicts that the luminosity of super-Eddington accretion flows scales logarithmically with the black hole (BH) accretion rate, serving as a critical diagnostic for their properties. Previous numerical simulations have primarily examined this relationship for BH accretion rates below $2\\times10^2$ times the Eddington accretion rate ($\\dot{M}_{\\rm Edd}$). We perform numerical simulations of radiation hydrodynamics to investigate the accretion flows with accretion rates ranging from $\\sim 40$ to $\\sim2 \\times 10^4\\, \\dot{M}_{\\rm Edd}$. Our results show that the slim-disk model underestimates both radiative luminosity and radiative efficiency when the BH accretion rate exceeds $\\sim4 \\times 10^3\\, \\dot{M}_{\\rm Edd}$. This deviation is attributed to the growing significance of the photon-trapping effect within the winds. This effect is not accounted for in the slim-disk model. Additionally, we find that at larger radii, the energy flux in the winds transitions from being radiation-energy-dominated to kinetic-energy-dominated as the accretion rate increases. At high accretion rates ($>260\\dot{M}_{\\rm Edd}$), the total energy release efficiency (including both released radiative and kinetic energies) approaches a constant value of $\\sim3 \\times 10^{-3}$, far above the efficiency predicted by the slim disk model. It should be emphasized that, given the limitations of the model, our quantitative results should be regarded as indicative rather than definitive. The inclusion of magnetic fields, general relativistic effects, a more sophisticated treatment of radiation, and other factors could alter these quantitative results. However, our results are valuable for investigating the feedback mechanisms of BHs on their surrounding environments.",
+      "published": "2026-12-08T11:06:43Z",
+      "authors": [
+        "Xiao-Hong Yang",
+        "Zhe-hong You",
+        "De-Fu Bu"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12942v1",
+      "score": 5,
+      "ai_summary": "However, our results are valuable for investigating the feedback mechanisms of BHs on their surrounding environments."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12707v1",
+      "title": "Simulation-Based Expectation-Maximization with Diffusion Models for Inferring Structured Backgrounds in Astronomical Images",
+      "abstract": "Background estimation is a fundamental stage in astronomical image processing pipelines and is important for studying the interstellar medium (ISM). Current background-estimation approaches make strong assumptions about the background's structure, limiting their ability to recover the background faithfully in the Galactic plane, where the ISM varies on small spatial scales and stars are dense. We propose inferring the background with minimal assumptions about its structure, instead assuming the foreground component is fully specified. To operationalize this assumption, we introduce a simulation-based expectation-maximization (EM) scheme that infers backgrounds using a fixed foreground simulator and a conditional diffusion model of the background, updated at each EM iteration. In experiments with semi-synthetic data, the proposed method exhibits lower flux bias than three comparators and preserves the background's autocorrelation structure. In optical images from the Dark Energy Camera Plane Survey (DECaPS) of the inner Galactic plane, with stellar crowding and diffuse structure that varies on small scales, we produce maps of the ISM that agree with far-infrared dust maps and extend to finer scales than far-infrared telescopes resolve.",
+      "published": "2026-12-08T08:16:36Z",
+      "authors": [
+        "Gabriel Alfonso Patron Herrera",
+        "Jeffrey Regier"
+      ],
+      "cats": [
+        "astro-ph.IM",
+        "stat.AP"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12707v1",
+      "score": 5,
+      "ai_summary": "To operationalize this assumption, we introduce a simulation-based expectation-maximization (EM) scheme that infers backgrounds using a fixed foreground simulator and a conditional diffusion model…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12498v1",
+      "title": "Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors",
+      "abstract": "Gravitational lensing of gravitational waves (GWs) in the geometric-optics regime produces multiple images of a source with same source properties, but with different magnifications, phase-shifts, and lensing time-delays. This work aims to assess the feasibility of the detection of strongly lensed GWs from future observations with GW detectors, such as LIGO, Virgo, KAGRA, and LIGO-India. Starting from a realistic simulation of GW sources embedded in a cosmological simulation MICECATv2.0, and considering the singular isothermal sphere lens model, we calculate the probability of detecting lensed events with the aforesaid GW detectors. As distant sources are more likely to be lensed, we find that about 60% of these sources have at least one lensed image with a matched-filtering signal-to-noise ratio in super-threshold (above eight) to qualify as an event and the other image of the lensed pair is sub-threshold, while for the remaining 40% of the simulated lensed events, both the lensed images are sub-threshold. Furthermore, to assure confirm detection of strongly lensed images from the same source and not from different sources whose properties match and that are also within the sky-localization error, we estimate the astrophysical false alarm rate for the detection of strongly lensed events. We find that with a network of five detectors and the currently known merger rate of binary black holes, strongly lensed events having a lensing time-delay less than six days can be isolated from astrophysical background more confidently than otherwise, as astrophysical sources can produce a large false alarm for longer time-delays.",
+      "published": "2026-12-08T05:29:28Z",
+      "authors": [
+        "Aniruddha Chakraborty",
+        "Suvodip Mukherjee"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12498v1",
+      "score": 5,
+      "ai_summary": "Starting from a realistic simulation of GW sources embedded in a cosmological simulation MICECATv2.0, and considering the singular isothermal sphere lens model, we calculate the probability of…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12303v1",
+      "title": "Can matter surrounding a black hole be modeled by a perfect fluid?",
+      "abstract": "Static, spherically symmetric matter distributions around black holes are commonly modeled as effective anisotropic fluids with a prescribed density profile. We investigate under which conditions such a distribution can emerge from an inner vacuum region bounded by a radius $r_\\text{in}$ outside the event horizon, with density and pressures vanishing at the boundary. We show that a perfect fluid with nonnegative density and pressure cannot satisfy these conditions, so that pressure anisotropy is required. Guided by the near-boundary equilibrium equations, we propose a quasi-local anisotropy equation of state, $q-p=ξρm/(r-2m)$, which reduces to the Einstein cluster for $ξ=1/2$ and supports a positive radial pressure for $ξ>1/2$. The dominant energy condition near the boundary requires $r_\\text{in}\\geq(ξ+2)M_\\text{bh}$, and the same bound follows from a necessary condition for subluminal sound speeds under a homogeneous-perturbation prescription. In the Einstein-cluster case, we propose an everywhere regular expression for the tangential sound speed. This speed becomes superluminal at a compactness slightly below the threshold for the emergence of new light rings. We also show that the configurations are potentially unstable against cracking. The same equation of state reproduces a known family of exact uniform-density anisotropic stars interpolating between the Schwarzschild interior and the Florides solutions. Finally, at large radii, solutions with $ξ>1/2$ are unavoidably attracted to a pressure-dominated branch that violates the dominant energy condition and spoils asymptotic flatness; a radially varying anisotropy can reconcile the inner and outer boundary conditions only if the transition width is fine-tuned.",
+      "published": "2026-12-08T01:36:41Z",
+      "authors": [
+        "Dylan S. Fonseca",
+        "Caio F. B. Macedo",
+        "Manuel E. Rodrigues",
+        "Leandro A. Lessa",
+        "Diego Rubiera-Garcia"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12303v1",
+      "score": 5,
+      "ai_summary": "Static, spherically symmetric matter distributions around black holes are commonly modeled as effective anisotropic fluids with a prescribed density profile."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13525v1",
+      "title": "Accretion streamers in a distributed protostellar envelope",
+      "abstract": "Accretion streamers are usually interpreted with ballistic streamline models that place all the gravitating mass at a central point. That assumption fails whenever the envelope holds a mass comparable to or larger than that of the protostar. We present a streamer model that follows a fluid element falling through a spherically symmetric, power-law envelope, subject to radiation pressure and ram-pressure drag, and we apply it to representative low- and high-mass protostellar systems. A distributed envelope pulls less strongly than a point mass equal to the total, so the streamer follows a wider trajectory, with a pericenter larger by a factor of two or more in our examples. The difference grows as the stellar mass fraction decreases and as the density profile becomes shallower. Radiation pressure moves the pericenter further outward, which matters only for luminous high-mass protostars. Drag moves it inward, by an amount set by the envelope column swept along the path relative to the column of the streamer. A Keplerian streamline fitted to such a trajectory returns a mass between the protostellar mass and the total. In our examples it exceeds the former by factors of about one to five and recovers one fifth to one half of the latter, with a smaller bias for streamers that turn closer to the star. The model has degeneracies, since different pairs of parameters give the same pericenter. The hardest to break is between the stellar mass fraction and the density index, which an independent measurement of the protostellar mass resolves.",
+      "published": "2026-12-08T17:09:55Z",
+      "authors": [
+        "Emilio Tejeda",
+        "Roberto Galván-Madrid",
+        "Jaime E. Pineda"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13525v1",
+      "score": 4
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13288v1",
+      "title": "Energetic particles accelerated via turbulent magnetic reconnection in protoplanetary discs -- II. Feedback on chemistry and observables",
+      "abstract": "Context. Energetic particles (EPs) accelerated by turbulent magnetic reconnection may provide an internal source of ionisation in protoplanetary discs. We investigate their effects on the chemistry and mid-infrared emission of warm inner discs and look for signatures accessible to the James Webb Space Telescope (JWST). Methods. We used a grid of T Tauri disc models to test how accretion luminosity, dust settling, and EP normalisation affect molecular abundances, line fluxes, and line ratios. The effective EP normalisation is the particle injection efficiency multiplied by a factor that rescales the reference accretion power. We also varied the X-ray luminosity and elemental C/O ratio. Results. EPs enhance ionisation over a broad vertical layer. In UV-irradiated gas, secondary photons produced by EPs dissociate CO and N$_2$, increasing the supply of radicals that promote HCN and C$_2$H$_2$ formation. Deeper in the disc, where stellar UV is attenuated, EP ionisation more directly controls the electron abundance. HCN shows the strongest spectral response, with an integrated flux increase of about 60% in the fiducial model. C$_2$H$_2$ brightens less, while NH$_3$ emission weakens. In our models, EP signatures remain potentially detectable with JWST at effective EP normalisations of about 0.05 or higher. Conclusions. Changes in X-ray luminosity and elemental C/O can mimic the HCN brightening. The relative response of HCN and C$_2$H$_2$ helps distinguish these effects in the models tested. Combining their flux ratio with independent constraints on irradiation and composition offers a way to test for locally accelerated EPs with JWST.",
+      "published": "2026-12-08T14:36:50Z",
+      "authors": [
+        "Valentin Brunn",
+        "Christian Rab",
+        "Daniele Galli",
+        "Marco Padovani",
+        "Alexandre Marcowith"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13288v1",
+      "score": 4
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13000v1",
+      "title": "Late Radio Flares from Tidal Disruption Jets as Probes of Magnetized Disks and Black Hole Spin",
+      "abstract": "The physical origin of late-time radio flares in tidal disruption events (TDEs) remains unclear. In this Letter, we investigate whether these flares can be explained by relativistic jets powered by the Blandford-Znajek mechanism as the accretion flow transitions to a geometrically thick hard state. We find that jets associated with magnetically arrested disks (MADs) can reproduce the observed peak radio luminosities. In this state, quasi-periodic magnetic flux eruptions mediated by magnetic reconnection can produce multiwavelength flares with characteristic durations of ~10^3 s, providing an opportunity to test our MAD jet scenario. We further propose a method to constrain BH spins by combining observations of late-time radio emission and flares associated with magnetic flux eruptions. Applying this diagnostic to AT2019teq, we obtain a lower limit of a>0.5.",
+      "published": "2026-12-08T11:44:53Z",
+      "authors": [
+        "Rin Oikawa",
+        "Yuri Sato"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13000v1",
+      "score": 4
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12905v1",
+      "title": "Discovery of the most distant odd radio circle known to-date reveals its nature as fossil AGN lobes",
+      "abstract": "Odd radio circles (ORCs) are ring-like radio sources, first discovered in ASKAP and MeerKAT surveys, that show no emission at any other wavelength than radio. Despite several proposed formation scenarios, their physical origin is still unclear, and the small number of known examples may give a skewed picture of the underlying population. A newly detected ORC, ORC J0400-4322, notable for both its angular small size and its high redshift, probes these circumstances directly and allows us to test which of the proposed formation models, such as AGN activity, galactic outflows, or merger shocks, best matches an object at the faint, compact end of the distribution. We present a radio spectropolarimetry analysis of ORC J0400-4322, using deep MeerKAT L-band data, complemented by an analysis of optical and mid-infrared light curves of the host galaxy and by cosmological zoom-in simulations of merger-driven shocks. The host galaxy, a red elliptical galaxy at $z_{\\rm phot}=0.838\\pm0.027$, is the most distant ORC host known. With a physical diameter of $~230$kpc, it is smaller than most ORCs, despite an unusually high radio power for its size. The spectrum is steep ($α=-1.06\\pm0.03$), and the equipartition magnetic field of $1.98\\,μ$G sits below the CMB-equivalent field strength at this redshift, so inverse Compton losses outpace synchrotron cooling. An AGN-driven origin, either via precessing jet lobes/spines or proton-dominated end-on jets, provides the most consistent explanation for ORC J0400-4322, supported by the detected mid-infrared variability of the host galaxy. Explosive-outflow and merger-shock scenarios, although considered, fail to reproduce the weak polarisation. The lack of polarisation, in contrast to larger, more strongly polarised ORCs, suggests that the ORC class may comprise a `mixed bag of objects' rather than a single unified phenomenon.",
+      "published": "2026-12-08T10:43:52Z",
+      "authors": [
+        "Sam Taziaux",
+        "Anna Ivleva",
+        "Patrik M. Veres",
+        "Ildar Khabibullin",
+        "Ray P. Norris",
+        "Elena L. Marci-Boehncke",
+        "Lucas Gréaux",
+        "Anna Franckowiak",
+        "Alec J. M. Thomson",
+        "Timothy J. Galvin",
+        "George H. Heald",
+        "Björn Adebahr",
+        "Christopher J. Riseley",
+        "Ralf-Jürgen Dettmar",
+        "Dominik J. Bomans"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12905v1",
+      "score": 4
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13687v1",
+      "title": "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs",
+      "abstract": "We present the first constrained realization of the Universe based on observations from the Dark Energy Spectroscopic Instrument (DESI), using luminous red galaxies (LRGs) from Data Release 1 (DR1). We run an N-body simulation to gravitationally evolve initial conditions inferred from these galaxies by the Linear Field Transformer (LiFT)--a neural, implicit field-level reconstruction method--to produce constrained matter density and velocity lightcones. We predict cosmic microwave background (CMB) lensing, galaxy shear, and velocity templates for the kinetic Sunyaev-Zel'dovich (kSZ) effect. Cross-correlations detect the predicted matter distribution in Planck Public Release 4 (PR4) and Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) CMB lensing with amplitude signal-to-noise ratios ($S/N$) 16.0 and 19.3, respectively. The predicted convergence achieves correlations of $r\\simeq0.15$ and $0.27$ with these maps around $\\ell=150$. Hyper Suprime-Cam (HSC) Year 3 galaxy shear provides complementary detection across source-redshift bins, with a combined $S/N$ of 28.1, reaching correlations of $r\\simeq0.26$-$0.28$ around $\\ell=550$ in the two highest source bins. Velocity-weighted ACT temperature profiles give an $S/N$ of 10.44 using 825,580 DESI galaxies. To our knowledge, these are the highest reported $S/N$ of CMB-lensing and kSZ cross-correlations, and the first galaxy-lensing cross-correlation, from a constrained realization of an external galaxy survey. We use HalfDome mocks to forecast the future sensitivity of Simons Observatory (SO) and the Legacy Survey of Space and Time (LSST). These results connect neural reconstruction of DESI to dynamical predictions for observed cosmic structure, providing a digital twin of our Universe, and a foundation for joint analyses of matter clustering, velocities, and baryonic physics.",
+      "published": "2026-12-08T18:57:46Z",
+      "authors": [
+        "Adrian E. Bayer",
+        "Daniel J. Eisenstein",
+        "Liam Parker"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13687v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13577v1",
+      "title": "Constraining Einstein scalar Gauss Bonnet with Population Inference and Single Events",
+      "abstract": "Hierarchical inference is now a standard tool for agnostic population-level tests of General Relativity with binary black hole (BBH) mergers, but mapping agnostic constraints onto a specific theory often neglects correlations across post-Newtonian (PN) orders and source parameters. Here, we perform a theory-specific hierarchical analysis of shift-symmetric Einstein-scalar-Gauss-Bonnet (EsGB) gravity using events from GWTC-4.0, systematically assessing how the key assumptions underpinning population-level bounds affect the constraints. Modeling the population distribution of the coupling as a truncated Gaussian, we obtain a 90% upper bound on the posterior predictive distribution of $\\sqrtα \\le 1.69$ km. This bound shifts by at most 0.46 km across alternative astrophysical and EsGB population models and event selections. Neglecting astrophysical modeling and selection effects tightens the bound to $\\sqrtα \\le$ 1.25-1.64 km, while imposing a universal coupling a priori gives direct bounds of $\\sqrtα \\le$ 0.98-1.15 km, depending on the event selection. We find no evidence for a non-universal coupling. We also show that including GW190814, assuming it is a BBH, drives the population bound outside the weak-coupling regime. Finally, we show that mapping agnostic single-order PN constraints onto EsGB can yield bounds that violate the weak-coupling condition, and that conclusions drawn from agnostic comparisons, such as those between GW250114 and the GWTC-4.0 population, do not necessarily carry over to a theory-specific analysis.",
+      "published": "2026-12-08T17:41:01Z",
+      "authors": [
+        "Shaun Swain",
+        "Geraint Pratten"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13577v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13571v1",
+      "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+      "abstract": "Galaxy clusters stand out as natural laboratories for studying the acceleration and propagation of high-energy cosmic rays. These environments host large-scale shocks and turbulence capable of accelerating cosmic rays to very high energies, while their size and magnetic fields can confine these particles for long periods. This confinement allows cosmic rays to interact with the intracluster gas and produce high-energy neutrinos and gamma rays. In this work, we numerically investigate the diffusive transport of cosmic rays in galaxy clusters with different dynamical states and compare two spatial distributions of sources: a central source and sources distributed in proportion to the baryon density of the intracluster medium. We find that, for the same total injected cosmic-ray luminosity, the central-source configuration produces a differential neutrino flux approximately four times that of the extended-source configuration within the same environment. The projected intensity maps and angular distributions of the flux further show that configurations with comparable production levels can nevertheless exhibit distinct spatial distributions. Among the systems with extended sources, the neutrino flux is higher in the relaxed cluster, while the spectra have similar shapes in all three environments. The merging and post-merger systems produce comparable fluxes but differ in the spatial and angular distributions of the emission. Our results show that neutrino production depends not only on the power injected into cosmic rays, but also on where within the cluster these particles are injected and on the properties of the gas they traverse during transport.",
+      "published": "2026-12-08T17:36:32Z",
+      "authors": [
+        "S. Adduci Faria",
+        "R. Alves Batista",
+        "E. M. de Gouveia Dal Pino"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13571v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13472v1",
+      "title": "BUDDI-GC: Simultaneous Spectral Decomposition of Galaxy Components and Globular Clusters in Integral-Field Spectroscopy",
+      "abstract": "Globular clusters (GCs) trace galaxy assembly and evolution. Integral-field spectroscopy enables simultaneous studies of galaxy structure and GC systems, but extracting compact-source spectra against a bright, varying background remains challenging. We present BUDDI-GC, an extension of the Bulge and Disc Decomposition of IFU Data (BUDDI) that simultaneously models galaxy components and embedded point sources in IFU datacubes. BUDDI-GC incorporates point spread functions into the decomposition. Sources are identified through image processing and extraction in MUSE datacubes, then fitted with the host galaxy using GALFITM. Component spectra are analysed with pPXF to measure radial velocities. We demonstrate the method using MUSE observations of the Centaurus Cluster lenticular galaxy CCC 122 (NGC 4706). The bulge, disc, and lens are recovered, with consistent stellar radial velocities ($v_{\\rm sys}\\simeq3740$--$3775~{\\rm km\\,s^{-1}}$). We extract 57 point-like sources: 28 GC candidates, eight foreground stars, six likely background galaxies, and 15 unclassified sources with insufficient spectral quality. GC candidates show varied velocity offsets, with some following the host's stellar rotation. One candidate ($3013\\pm21~{\\rm km\\,s^{-1}}$) has a velocity consistent with a nearby dwarf companion ($3142\\pm34~{\\rm km\\,s^{-1}}$), suggesting association with the dwarf rather than CCC 122. Exploratory stellar-population fits indicate predominantly metal-poor, intermediate-to-old populations, although low continuum S/N ($\\sim11$--16) limits these estimates. BUDDI-GC enables simultaneous spectroscopic analysis of galaxy components and embedded compact sources, offering a new approach to studying GC systems in complex environments. Applying it to larger samples will help investigate links between GC populations, galaxy structure, and assembly.",
+      "published": "2026-12-08T16:31:58Z",
+      "authors": [
+        "Yasna Ordenes-Briceño",
+        "Evelyn J. Johnston",
+        "Boris Haeussler",
+        "Matias Blaña",
+        "Arianna Cortesi",
+        "A. Fraser-McKelvie",
+        "Bruno Rodríguez Del Pino",
+        "Ana L. Chies-Santos",
+        "Yara L. Jaffé",
+        "Sorya Lambert",
+        "Yun-Kyeong Sheen",
+        "Nair Aparna"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13472v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13414v1",
+      "title": "A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A",
+      "abstract": "High-energy neutrinos are a promising tool for identifying sources of high-energy cosmic rays. As their travel is unaffected by magnetic fields, they are direct tracers of hadronic interactions. High-energy astrophysical neutrinos have been associated with active galactic nuclei (AGN) and other sources. We examine IceCube-220303A, a high-energy neutrino event of likely astrophysical origin, as a promising counterpart for WISEA,J175051.31+105645.3, a radio-quiet active galactic nucleus and the only viable source within the neutrino's uncertainty region. We carried out a multiwavelength follow-up campaign. We provide the first spectroscopic redshift and classification as a Seyfert type 2; we model the galaxy morphology and find it to be a late-type galaxy. We estimate the black hole mass using the $M_\\mathrm{BH}$-$σ_\\ast$ relation. Unusually, we also detect the presence of a relativistic outflow, possibly at a projected size scale of $\\sim$8 kpc. Follow-up NuSTAR, Swift, and archival data allow us to construct a multiwavelength spectral energy distribution (SED) and calculate expected neutrino numbers. We identify WISEA,J175051.31+105645.3 as the most likely counterpart source from a spectral analysis of its expected hadronic emission.",
+      "published": "2026-12-08T15:56:24Z",
+      "authors": [
+        "Nur Schettino",
+        "Felicia McBride",
+        "Ava Biasotti",
+        "Alexis Coleiro",
+        "Alessandra Corsi",
+        "Derek B. Fox",
+        "Wilder Harwood",
+        "Kohta Murase",
+        "Thomas D. Russell"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13414v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13235v1",
+      "title": "The curious case of microlensing event Gaia21ccu. A binary-lens event in the Galactic plane with complex post-peak features",
+      "abstract": "Context. Galactic microlensing events caused by binary lenses often exhibit strong caustic-crossing features, producing highly magnified light curves with sharp, non-smooth variations. Such light curves can be modelled by specifying the geometry and motion of the observer-lens-source system and solving the lens equation. Aims. To investigate the physical nature of Gaia21ccu, a microlensing event first discovered by Gaia, we analyse all available observations and compare different models of the light curve. Methods. Observational data were collected using a network of follow-up telescopes that responded promptly to the original Gaia alert, providing dense photometric coverage in multiple observing bands. Spectra of the source were also obtained to determine its spectral type and distance. The combined Gaia21ccu light curve was modelled using the pyLIMA microlensing modelling software. Binary-lens models including microlensing parallax and lens orbital motion were explored and evaluated. Additional effects, such as a double source, were also investigated. Results. Gaia21ccu is an unusually long-duration binary-lens event. The Einstein timescale is approximately 1500 d, and the event remained measurably above baseline for about 2.5 yr. The inferred total lens mass is $M_{\\rm L}=1.237^{+0.165}_{-0.140} M_\\odot$ at a distance $D_{\\rm L}=1.636^{+0.104}_{-0.098}$ kpc. We demonstrate that a static binary lens cannot reproduce the prolonged and complicated post-peak behaviour captured by the observations, which necessitates the consideration of second-order effects. In particular, the long-duration light curve exhibits a significant annual-parallax signal, while lens orbital motion effects are also strongly detected.",
+      "published": "2026-12-08T14:11:13Z",
+      "authors": [
+        "Y. Tsapras",
+        "E. Bachelet",
+        "R. Street",
+        "M. Hundertmark",
+        "V. Bozza",
+        "M. Dominik",
+        "A. Cassan",
+        "J. Wambsganss",
+        "K. A. Rybicki",
+        "P. Zielinski",
+        "R. Figuera Jaimes",
+        "P. Rota",
+        "Ł. Wyrzykowski",
+        "P. J. Mikołajczyk",
+        "K. Kotysz",
+        "F. -J. Hambsch",
+        "U. Bastian",
+        "A. Udalski",
+        "P. Mr{ó}z"
+      ],
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13235v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13156v1",
+      "title": "Radio depolarization canals induced by interferometric filtering as fingerprints of resolved-out magnetized structures",
+      "abstract": "Depolarization canals are elongated minima in diffuse Galactic polarized synchrotron emission, observed from early polarization surveys to recent LOFAR observations. Besides beam depolarization, radio interferometers remove large-scale polarized emission by undersampling short baselines, possibly altering canal morphology. We investigate how interferometric spatial filtering modifies diffuse polarized emission and depolarization canals, and whether filtered structures retain information on the magnetic-field geometry. We generated noiseless synthetic synchrotron polarization maps at 120-167 MHz from a magnetohydrodynamic simulation including differential Faraday rotation, along a line of sight perpendicular to the mean magnetic field. Faraday tomography and controlled Fourier-space filtering emulate interferometric observations. We analyzed the spatial power spectra of the polarized emission and the morphology and orientation of the canals. Filtering removes large-scale Stokes modes, shifts the apparent power of polarized intensity toward smaller scales, and fragments broad depolarized regions into a denser network of narrow canals. The filtered morphology remains preferentially aligned with the projected magnetic field (median of 6.63-8.37 degrees), preserving the large-scale magnetic anisotropy. The peak of the polarized-intensity power spectrum shifts with filtering strength and thus does not trace a unique physical scale. Interferometric filtering alone can therefore produce narrow canals from broader depolarized regions. Canals observed with interferometers such as LOFAR should be interpreted as the combined result of the magnetized interstellar medium and the instrumental transfer function: fingerprints of resolved-out magnetized structures rather than intrinsically narrow features. The same mechanism may affect interferometric polarimetry at cm-to-mm wavelengths.",
+      "published": "2026-12-08T13:22:19Z",
+      "authors": [
+        "Jack Berat",
+        "Andrea Bracco",
+        "Marc-Antoine Miville-Deschênes",
+        "Patrick Hennebelle"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13156v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12932v1",
+      "title": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
+      "abstract": "We present VALLEY, an efficient saddle-free quasi-Newton trust-region method for stiff, non-convex, differentiable objectives. VALLEY keeps a curvature model in eigendecomposed form, refines it with symmetric rank-one (SR1) updates, and discounts outdated curvature with a forgetting mechanism. It needs only one value-and-gradient query per step. Its damped step is Newton-like along stiff directions, gradient-like along soft ones, and descends along negative curvature. We applied VALLEY, with a parameterization adapted to the optics, to the Learn2Design-2026 competition on gravitational-wave detector design. On the GPU, 48 VALLEY lanes (independent runs) advance in lock-step from public designs that VALLEY itself refined offline, and successive halving concentrates the budget on the most promising local optima. The submission ranked first in the final evaluation, both on the ten official topologies ($-0.935\\pm0.015$) and on the extended 50-topology comparison of the top ten teams ($-0.940\\pm0.006$), where it found the best design of all teams on 33 topologies and the comparison's lowest loss, $-1.055$. Run longer on a single laptop, VALLEY has since reached losses of $-1.18$, $-1.24$ and $-1.32$ on UIFO grid sizes 3, 4 and 5, the best we know of.",
+      "published": "2026-12-08T11:03:10Z",
+      "authors": [
+        "Sebastian Ament"
+      ],
+      "cats": [
+        "math.OC",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12932v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12746v1",
+      "title": "Spectroscopic redshifts of selected flat-spectrum radio sources II",
+      "abstract": "This paper presents the second campaign of spectroscopic observations conducted within the Search for Milli-Lenses (SMILE) program. SMILE aims to place statistical constraints on the occurrence of gravitationally lensed systems on milliarcsecond scales using high-resolution imaging with Very Long Baseline Interferometry (VLBI). The SMILE sample comprises a complete, flux-limited (8.4GHz) set of 4968 radio-loud active galactic nuclei drawn from the Cosmic Lens All-Sky Survey (CLASS). As detailed in Paper I, many sources in the sample lack accurate redshift measurements: they either have no redshift estimate in the available literature and catalogs or have only photometric estimates, many of which differ substantially among catalogs. Redshift measurements are required to convert angular scales to physical distances, derive intrinsic source luminosities, characterize jet kinematics, and draw cosmological and population-level inferences. This information gap therefore poses a direct obstacle to the scientific goals of SMILE. To address it, we initiated an observational program to obtain spectroscopic redshifts for the sample. Here, we build on the initial observations reported in Paper I and present the results of a second observing campaign conducted with the 2.2 m telescope at the Centro Astronómico Hispano-Alemán (CAHA, also known as the Calar Alto Observatory). Of the 27 sources targeted, we obtained spectroscopic redshifts for 12 objects. Four of these redshifts are reported here for the first time.",
+      "published": "2026-12-08T08:43:52Z",
+      "authors": [
+        "D. Blinov",
+        "V. Missaglia",
+        "A. Floris",
+        "A. Zezas",
+        "I. Agudo",
+        "C. Casadio"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12746v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13622v1",
+      "title": "Precision Galaxy Cluster Luminosity Functions: Unveiling a Persistent Faint-End Upturn across Hercules",
+      "abstract": "The next generation of wide-area surveys will provide new opportunities to infer the luminosity function of galaxy clusters from broadband data alone. In this work, we develop a formalism for inferring the cluster luminosity function and discuss the key systematics that must be modeled for precision science. We show that variations in the depth, driven by systematics such as the pointing strategy and physical phenomena such as the intracluster light, must be corrected for to carry out an accurate background subtraction. This formalism is applied to deep observations of the Hercules Supercluster, revealing a persistent faint-end upturn in the red galaxies ($α_f = -1.84^{+0.20}_{-0.21}$) and tentative evidence of a faint-end upturn in the blue galaxies ($α_f = -1.91^{+0.15}_{-0.16}$). This is consistent with a rich population of red and blue dwarf galaxies which have built up in the outskirts of each cluster in the complex.",
+      "published": "2026-12-08T18:12:15Z",
+      "authors": [
+        "Anthony M. Englert",
+        "Ian Dell'Antonio",
+        "Douglas Clowe",
+        "Zacharias Escalante",
+        "Shenming Fu",
+        "Eric Habjan",
+        "Soren Helhoski",
+        "Jacqueline McCleary",
+        "Mireia Montes",
+        "Jessica Nelson",
+        "Marc Postman",
+        "Jubee Sohn",
+        "Lillian E. Wright"
+      ],
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13622v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13556v1",
+      "title": "Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System",
+      "abstract": "How close could a dark compact object, such as a black hole or neutron star with no detectable emission, be to the Solar System without it being detected? Directly detecting a black hole is unlikely, while luminous neutron stars constitute only a fraction of the overall population. Indirect methods exist, but microlensing and astrometry are sensitive only along particular lines of sight, while limits from planetary ephemerides and pulsar accelerations cover the surrounding volume but are not sensitive to the motion of a distant object. As an object passes close to the Solar System it will cause the Solar System barycentre to accelerate; the rate of change of this acceleration will imprint a signal in pulsar timing observations. We show how a compact object moving in proximity to the Solar System affects the timing measurements of a pulsar timing array, and develop a Bayesian inference approach by which this effect might be detected. We analyse 52 pulsars from the second data release of the International Pulsar Timing Array, and find no evidence for a signal from a nearby unknown object. As a result we exclude, at 95% credibility, a 1$M_{\\odot}$ object approaching with an inward radial speed of 100km/s within 0.14pc. A data set of equal sensitivity would detect such an object approaching from 90% of directions once it came within 0.098-0.105pc, around 1000 years before it could reach us.",
+      "published": "2026-12-08T17:26:42Z",
+      "authors": [
+        "Daniel Williams",
+        "Graham Woan",
+        "Norman Gray"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13556v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13329v1",
+      "title": "Scalar-Induced Gravitational Waves in Full General Relativity",
+      "abstract": "Scalar-induced gravitational waves (SIGWs) arise from nonlinear interactions of primordial curvature perturbations, calling for a fully nonperturbative treatment at large amplitudes. For the first time, we use numerical-relativity simulations to calculate their spectra in full general relativity. For Gaussian curvature perturbations with a narrow lognormal power spectrum peaked at $k_\\star$ and with integrated amplitude $A_ζ$, the extracted spectra recover the standard second-order prediction at small amplitudes. At intermediate amplitudes ($A_ζ\\sim 10^{-3}$), the results reveal a multipeaked structure with higher acoustic resonances near $k_n/k_\\star \\simeq n/\\sqrt{3}$. This structure is potentially accessible to space-based interferometers and may provide a distinctive fingerprint of enhanced, narrowly peaked curvature perturbations. At larger amplitudes ($A_ζ\\sim 10^{-2}$), the integrated spectral power decreases by about $20\\%$ relative to second order, while the dominant peak is unexpectedly suppressed by about $50\\%$, which can bias the inferred primordial black-hole (PBH) abundance by several orders of magnitude. These findings underscore the necessity of full general relativity for modeling SIGWs from large curvature perturbations and inferring the abundance of associated PBHs.",
+      "published": "2026-12-08T15:02:58Z",
+      "authors": [
+        "Zhuan Ning",
+        "Xiang-Xi Zeng",
+        "Rong-Gen Cai",
+        "Shao-Jiang Wang"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13329v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13276v1",
+      "title": "One year of Solar Low Energy X-ray Spectrometer (SoLEXS) on Board Aditya-L1: Performance and Brief Science Results",
+      "abstract": "Solar Low Energy X-ray Spectrometer (SoLEXS) on board Aditya-L1 is a Sun-as-a-star soft X-ray spectrometer covering the energy range of 2 to 22 keV. With its spectral resolution ($\\approx$ 170 eV at 5.9 keV) better than RHESSI and similar to that of XSM on board Chandrayaan-2, energy coverage larger than earlier flown soft X-ray spectrometer, and being at Sun-Earth L1 location, SoLEXS has the potential to study solar flares with very high duty cycle (> 95%). SoLEXS is operational from December 2023 and have provided science quality data for more than a year. It has so far detected more than 10,000 flares (above GOES C-class) and provided spectroscopic information for all those flares. The performance of the instrument is studied regularly, using the on-board calibration source, over the period of its operation and found no degradation above the statistical uncertainties (within $\\pm$ 10 eV in FWHM of the Mn K$α$ line at 5.9 keV). The temperature and emission measure obtained from SoLEXS matches well with that of earlier observations during solar maximum period. First Ionization Potential (FIP) bias evolution during a flare indicate the coronal abundances reduces to the photospheric abundance during the peak of the flare and return back to coronal abundances during its decay phase. The flare frequency and rise time distribution are also studied from the SoLEXS flare data. They follow the power law with indices of -2.07 and -1.84 respectively indicating that they follow the fractal-diffusive self-organized criticality model (FD-SOC). The non flaring time quiet coronal plasma parameters are also studied for its temperature and emission measure variations during the current solar maximum. Finally, for the first time, the light curves of SoLEXS' large aperture detector is provided for its potential sensitive light curve analysis for future discussions.",
+      "published": "2026-12-08T14:31:48Z",
+      "authors": [
+        "K. Sankarasubramanian",
+        "Abhilash R. Sarwade",
+        "Kiran Lakshmipathaiah",
+        "Monoj Bug",
+        "S. Vaishali",
+        "Ankur Kushwaha",
+        "M. C. Ramadevi",
+        "Smrati Verma"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13276v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12376v1",
+      "title": "Quasi-Keplerian parametrization of eccentric equatorial Kerr geodesics in harmonic coordinates through fifth post-Newtonian order",
+      "abstract": "We derive the quasi-Keplerian (QK) parametrization of eccentric equatorial geodesics of a nonspinning secondary around a Kerr black hole in harmonic coordinates, extending the known Schwarzschild result to include the spin of the primary. We obtain the relations between the Darwin parametrization in Boyer--Lindquist coordinates, commonly used in black hole perturbation theory, and the QK orbital elements and parametrizing functions through fifth post-Newtonian (5PN) order, exact in the eccentricity and including all spin contributions that enter at this order. Both the Kepler equation and the azimuthal equation retain the QK form. We also express all QK quantities in terms of the energy and angular-momentum variables $\\varepsilon$ and $j$ commonly used in PN theory. In the Schwarzschild limit, our results reduce to the known 5PN QK results, and in the test-mass limit of PN theory they agree with the 3PN results for aligned-spin binaries.",
+      "published": "2026-12-08T03:11:35Z",
+      "authors": [
+        "M Laxman"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12376v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12359v1",
+      "title": "EVN imaging of the z = 5.56 blazar candidate PSO J1011-01",
+      "abstract": "High-redshift blazars at z > 4 are crucial for investigating the rapid growth of supermassive black holes, the co-evolution of black holes and relativistic jets, and the demographics of the early jetted AGN population. We present the first 1.7 GHz European VLBI Network (EVN) observations of PSO J1011-01, a radio-selected but X-ray-undetected blazar candidate at z=5.56. The EVN observations reveal a radio source that is spatially resolved on milliarcsecond scales. The fitted Gaussian component reaches a brightness temperature of T_b\\simeq5.9\\times10^{8}$~K, strongly supporting a compact AGN-related non-thermal synchrotron origin and ruling out thermal or star-formation-related radio emission. However, this brightness temperature alone does not provide compelling evidence for strong relativistic Doppler boosting; nevertheless, moderate Doppler boosting cannot be ruled out due to the limitations of a single-epoch, single-frequency measurement. The EVN observations recover nearly 90% of the non-simultaneous radio flux density measured by previous arcsecond-resolution observations, indicating that the radio emission is highly compact and dominated by parsec-scale structures on parsec scales. The case of PSO J1011-01 highlights the importance of high-resolution Very Long Baseline Interferometry (VLBI) observations in characterizing compact radio emission and assessing the blazar nature of sources whose X-ray diagnostics remain inconclusive.",
+      "published": "2026-12-08T02:51:26Z",
+      "authors": [
+        "Q. Yuan",
+        "P. F. Jiang",
+        "M. Zhang",
+        "N. Chang",
+        "Y. Xu",
+        "X. C. Li",
+        "Y. T. He",
+        "Y. You",
+        "L. Cui"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12359v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13669v1",
+      "title": "Discovery of nine OB + BH binaries in Gaia DR4",
+      "abstract": "We aim to characterise nine OB + BH systems for which radial-velocity measurements confirm the astrometric orbits found in a recently published list of candidate massive binaries formed by an OB star and a black hole (BH). We fit PoWR stellar atmosphere models to combined spectroscopic and photometric data to estimate effective temperatures and luminosities, from which we obtain evolutionary masses for the luminous stars. We adjust the three-dimensional orbital solutions through a joint fit of the Gaia epoch astrometry and radial velocities obtained from the RVS and complementary ground-based spectroscopy. This allows us to constrain the mass of the companions. While stripped stars cannot be fully ruled out based on the current data, they should have been seen as Wolf-Rayet stars in the available spectra, which is not the case. The masses for seven companions range between 10-13.5MSun, with two more extreme cases of 5MSun and 27MSun. Periods are in the range 55 to 1600d and most systems have modest eccentricities. The OB+BH systems that we analysed tend to have larger BH masses and smaller eccentricities than their BH+low-mass counterparts recently detected by Gaia, suggesting different formation pathways.",
+      "published": "2026-12-08T18:52:03Z",
+      "authors": [
+        "S. Janssens",
+        "H. Sana",
+        "J. Vrancken",
+        "K. Deshmukh",
+        "D. Takács",
+        "E. Šipková"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13669v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13617v1",
+      "title": "The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission",
+      "abstract": "Gravitational waves carry linear momentum, so a source that radiates preferentially in one direction recoils in the other. In nature this recoil is transient, as in the superkicks of merging black holes. Earlier propulsion proposals have relied on approximate vacuum solutions with unspecified sources or on elaborate matter couplings. To our knowledge, no compact, externally driven source has been shown to sustain a steady gravitational wave thrust, nor has the maximum thrust per unit radiated power been determined. We address both. We first hold two identical spheres on a fixed circular orbit with equal and opposite spins kept tangent to their trajectories, freezing the superkick configuration in place. Interference between their mass and current quadrupole radiation produces a constant thrust along the orbital axis, which we compute to first post-Newtonian order, including the mass and stresses of the supporting rod. Spheres of $1.4\\,M_\\odot$ and radius $11$~km, $60$~km apart and driven at $43.4$~Hz orbital and $100$~Hz spin frequencies, accelerate at about $9.8\\,\\mathrm{m\\,s^{-2}}$. We then derive a universal bound on the thrust-to-power ratio of gravitational radiation of given multipole content, set by the largest zero of a Jacobi polynomial. The bound caps a pure quadrupole at two-thirds of the photon-rocket limit $1/c$ and approaches that limit only as higher multipoles are added. Rather than demand relativistic internal motion, we supply these multipoles through geometry. Borrowing from end-fire antennas, we phase-lock non-spinning orbiting pairs stacked along a common axis, so that pairs radiating symmetrically on their own together beam one way. A 16-pair array reaches $92.3\\%$ of $1/c$. Both configurations demand extreme power and structural strength, but establish that steady, collimated gravitational wave propulsion is permitted in principle.",
+      "published": "2026-12-08T18:08:32Z",
+      "authors": [
+        "Shaun David Brocus Fell"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13617v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13345v1",
+      "title": "Scalar-Induced Gravitational Waves in Full Numerical Relativity: Diagnostics and Gauge Dependence",
+      "abstract": "We develop a numerical-relativity framework for computing scalar-induced gravitational waves (SIGWs) in full general relativity (GR), without truncating the dynamics at a finite perturbative order. We evolve the Einstein equations coupled to a radiation fluid from superhorizon curvature perturbations through horizon reentry and fully nonlinear gravitational-wave generation. Focusing on Gaussian curvature perturbations with a lognormal power spectrum, we compare two methods of extracting the gravitational-wave signal in full numerical relativity: metric-perturbation extraction and direct transverse-traceless projection of the conformal trace-free extrinsic curvature. We also consider different gauge choices, including geodesic slicing and variants of $1 + \\log$ slicing with zero or nonzero shift. With suitably chosen $1 + \\log$ slicing and vanishing shift, the two extraction methods agree closely and recover the standard second-order prediction in the weak-amplitude limit. By contrast, geodesic slicing can produce large artificial enhancements. These comparisons support the robustness of the nonlinear spectral changes found in full GR. At fixed integrated amplitude, broadening the primordial spectrum reduces the contrast of higher acoustic resonances and weakens the dominant-peak suppression, while the suppression of integrated spectral power is much less sensitive to the width.",
+      "published": "2026-12-08T15:10:15Z",
+      "authors": [
+        "Zhuan Ning",
+        "Xiang-Xi Zeng",
+        "Rong-Gen Cai",
+        "Shao-Jiang Wang"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13345v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13134v1",
+      "title": "The SRG/eROSITA all-sky survey. Gas density profiles and universality in the eRASS1 galaxy cluster sample",
+      "abstract": "This study aims to construct a unified or `universal' model representing the hot intracluster gas density profiles and following the growth history of massive halos down to $5.10^{13} M_{\\odot}$ and up to 7 Gyr in the past. We take advantage of the large range of masses and epochs spanned by the galaxy cluster catalogue established from the first eROSITA all-sky survey in X-rays (eRASS1) that benefits from extensive optical follow-up and weak-lensing mass calibration. We construct average mass growth tracks and we follow the evolution of median density profiles along them after rescaling radial coordinates by each cluster's typical radius ($r_{500}$). We design a simple parametric model that captures most of the deviations from self-similarity across epochs, radii and mass growth tracks. Once morphological selection biases are corrected for, none of the mass growth tracks complies with self-similar evolution. We provide the set of parameters that best represents our median trends. We compare our findings to custom implementations of one-dimensional mass accretion models, including a recent model featuring baryon decoupling. The gas density profiles follow different build-up scenarios whether they form part of poor or massive galaxy clusters. Most massive systems seem to maintain a quasi self-similar structure, except in their core regions that detach from the bulk of the ICM by maintaining either fixed density or growing denser. Lower-mass objects are continuously subject to processes that deplete their gas content, up to the furthest regions explored in this study (2 $r_{500}$). Except for the highest-mass systems, we are unable to reconcile simple accretion models with our observations. We interpret this finding as an unexpected complexity in non-gravitational processes shaping the gas distribution. (abridged)",
+      "published": "2026-12-08T13:10:23Z",
+      "authors": [
+        "N. Clerc",
+        "A. Liu",
+        "J. Sanders",
+        "E. Bulbul",
+        "E. Artis",
+        "Y. E. Bahar",
+        "J. Comparat",
+        "Z. Ding",
+        "V. Ghirardini",
+        "S. Grandis",
+        "M. Kluge",
+        "N. Malavasi",
+        "A. Merloni",
+        "F. Pacaud",
+        "M. E. Ramos-Ceja",
+        "X. Zhang"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13134v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12937v1",
+      "title": "A systematic test of redshift-dependent luminosity evolution in Type Ia supernovae",
+      "abstract": "The possible redshift evolution of the standardized Type Ia supernova absolute magnitude $M_B$ has important implications for the Hubble tension. However, its statistical significance and robustness remain uncertain. We investigate this possibility using the public SH0ES and Pantheon+ likelihood products, with full covariance propagation. For the coupled SH0ES R22 distance ladder ($0.0233<z_{\\rm HD}<0.15$), a linear drift yields $ε=-0.14\\pm0.24\\;\\mathrm{mag}\\,z^{-1}$ and $H_0=72.80\\pm1.08$ km/s/Mpc. These results remain consistent with constant $M_B$ across different redshift cuts and survey subsets. For the Pantheon+ sample ($z_{\\rm HD}>0.01$), we test three transition templates: a saturating ramp, an abrupt step, and a delayed ramp. Their low-$H_0$ global optima are strongly influenced by 62 light curves in $0.01<z_{\\rm HD}<0.015$. None of the templates reaches statistical significance after look-elsewhere calibration or familywise multiplicity control. Their signals also weaken when the peculiar-velocity dispersion is increased. Injection tests further show limited detection power ($42\\%$--$50\\%$) at the observed low-redshift transition scales. Within the adopted public data products, we find no significant evidence for $M_B$ evolution. These results highlight the sensitivity of transition signals to nearby supernovae and peculiar-velocity uncertainties. Caution is therefore warranted when invoking supernova luminosity evolution to explain the Hubble tension.",
+      "published": "2026-12-08T11:04:59Z",
+      "authors": [
+        "Jian Hu",
+        "Chen Wang",
+        "Yi Liu",
+        "Jianping Hu"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12937v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12692v1",
+      "title": "Automated Spiral-Arm Pitch-Angle Estimation in Galaxy Images Using Deep Learning",
+      "abstract": "Automated estimation of spiral-arm pitch angles is challenging because of projection effects, morphological variability, and limited observational measurements. We investigate a deep-learning framework combining synthetic galaxy modelling, geometry-aware preprocessing, MobileNetV2-based regression, and supervised adaptation to observational data. Without rotation augmentation, geometric preprocessing and spatial--frequency enhancement reduced the mean absolute error (MAE) from 1.613$^{\\circ}$ to 0.987$^{\\circ}$ on 2,200 synthetic test images. The quarter-turn-augmented model used for observational transfer achieved an MAE of 1.012$^{\\circ}$. A 2,016-image synthetic benchmark revealed artificial distortions from automatic deprojection of face-on galaxies. For these galaxies, outer-region moment estimation reduced the mean excess anisotropic stretching by 70.2% relative to Otsu-based ellipse fitting. Direct synthetic-to-real transfer underperformed median-based prediction, whereas supervised adaptation to 79 observational galaxies yielded a cross-validated ensemble MAE of 5.364$^{\\circ}$, 15.5% below that of the fold-specific median predictor under the adopted evaluation protocol. Adaptation within a catalogue of 2,617 galaxies achieved an MAE of 5.462$^{\\circ}$ on 393 held-out galaxies, 11.6% below that of frozen cross-catalogue transfer, although the advantage over the training-set median remained statistically inconclusive. Synthetic-domain gains from full preprocessing were not reproduced in the Hart catalogue, and substantial compression of the predicted pitch-angle distribution persisted after adaptation. These findings show that accurate recovery of synthetic spiral geometry does not guarantee reliable observational measurements, highlighting the importance of quality-controlled preprocessing, representative training data, and distribution-preserving regression.",
+      "published": "2026-12-08T08:04:12Z",
+      "authors": [
+        "Ramil R. Yavaev",
+        "Maxim V. Polyakov"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12692v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12516v1",
+      "title": "On the Lense-Thirring Effect and the Star S301 in the Galactic Centre",
+      "abstract": "The general relativistic Lense-Thirring effect (LTE) alters the motion of a test particle orbiting a rotating object with angular momentum $\\boldsymbol{S}$. Recently, El Dayem et al. (2026) discovered a new star, S301, along an extremely eccentric orbit within the stellar cluster surrounding the supermassive black hole (SMBH-or megapyknon) at the Galactic Centre (GC), suggesting that its LT (LT)-induced orbital shifts could be measurable within a decade. Here, it is shown that it is challenging. The SMBH's spin-which is the source of the LTE-could be measured or well constrained if the measurement precision can be conservatively improved by two orders of magnitude",
+      "published": "2026-12-08T05:42:55Z",
+      "authors": [
+        "Lorenzo Iorio"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.GA",
+        "physics.space-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12516v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13654v1",
+      "title": "A model-independent likelihood for the DES 3x2pt analysis",
+      "abstract": "We present a model-independent likelihood for the Dark Energy Survey Year 6 3x2pt analysis, implemented in Cobaya. It queries the theory code only for distances and the spectra of the fields each observable responds to: the Weyl potential for lensing, density and velocity for clustering and the Newtonian potential for intrinsic alignments. Its defaults reproduce the official pipeline and in LCDM the model-independent options leave the posteriors unchanged, while being faster. We show a worked example beyond LCDM that uses the likelihood to constrain a dark energy fluid with clustering. In this example we find, as expected, that the standard likelihood assumptions can significantly bias the constraints. We then discuss the statistical properties of the posteriors we obtain: their goodness of fit as a whole and in their parts, the compatibility with the calibration priors, their best-measured parameter combinations and their agreement with the cosmic microwave background.",
+      "published": "2026-12-08T18:36:59Z",
+      "authors": [
+        "Marco Raveri",
+        "Rojin Bayati",
+        "Giulia Campailla",
+        "Neel Shah",
+        "Kazuya Koyama",
+        "Sujeong Lee",
+        "João Rebouças",
+        "Otávio Alves",
+        "Agnès Ferté",
+        "Joann Jones",
+        "Meng-Xiang Lin",
+        "Jessica Muir",
+        "Judit Prat",
+        "Paul Rogozenski",
+        "David Sanchez Cid",
+        "Jonathan Blazek",
+        "Aurelio Carnero Rosell",
+        "Anna Porredon",
+        "Eusebio Sanchez",
+        "Noah Weaverdyck"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13654v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13643v1",
+      "title": "High-Z: A Three-Octave Spectrometer for Global 21-cm Measurements at Meter Wavelengths",
+      "abstract": "High-Z uses an electrically-short antenna with a very wide, achromatic beam pattern to provide three-octave spectra of the sky. The goal of the experiment is to study the formation of the first-stars via 21--cm absorption of Cosmic Background Radiation at redshifts from 6 to 55. Novel instrumentation presented includes: scaled, radial-extended, disc-cone antenna set, high-impedance low-noise amplifier, and calibration sources that employ a single-mode blackbody, noise diodes and delay-lines.",
+      "published": "2026-12-08T18:27:30Z",
+      "authors": [
+        "Joy Zhou",
+        "Abdulla Alhosani",
+        "Dylan Reilly",
+        "Olga Navros",
+        "Gwyneth Luster",
+        "Anh Ramirez",
+        "Theo Dardia",
+        "Norris Bach",
+        "José Miguel Jáuregui-García",
+        "Jeffrey B. Peterson"
+      ],
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13643v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13605v1",
+      "title": "Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data",
+      "abstract": "The Nancy Grace Roman Space Telescope images the near-infrared sky at close to Hubble's resolution over a field about 200 times larger than that of Hubble's infrared camera, and its data are processed, stored and analyzed largely in the cloud. We present, a free viewer for astronomical images, cubes and tables that runs in Visual Studio Code, as a desktop application, in Jupyter notebooks and as a self-contained web page. A data server running alongside the files sends the user's computer only the portion of the image in view, so images much larger than the available memory can be explored over an ordinary internet connection. With Roman commissioning data stored in the cloud, a 73-gigapixel, six-filter composite of the Galactic Center opens over a home broadband connection in 10-16 seconds and zooms to full resolution in 3-4 seconds. Pixel Clarity reads 10 image formats, including FITS, ASDF with gwcs, HDF5 and HiPS, and it can search the MAST archive and open Roman files without downloading them. It builds color composites from any number of filters, with hues and color balance that can be adjusted interactively, and it can share a view as a single web page that preserves the underlying data values. We demonstrate these capabilities with composites of the Galactic Center, the Orion Nebula and the young cluster NGC 3324 in the Carina Nebula.",
+      "published": "2026-12-08T18:01:03Z",
+      "authors": [
+        "Lane A. Meier",
+        "Maxime J. Rizzo",
+        "David M. Morgan"
+      ],
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13605v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13527v1",
+      "title": "Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission",
+      "abstract": "A recent census of discs around nearby Herbig stars has offered great opportunity for modelling, and a puzzling lifetime problem; not just for individual outliers, but for the Herbig population as a whole. Here we consider what is required to reconcile the apparent high accretion rates and low dust masses around the stars of mass $1.5-4\\,M_\\odot$ that continue hosting discs for $\\sim 4$ Myr. We develop simple extensions of the canonical magnetohydrodynamic (MHD) wind and viscously driven disc evolution models to emulate accretion bursts, increasing accretion rates with age and replenishment of the disc from the interstellar medium (ISM). We fit the observed population using a surrogate convolutional neural network model (CNN) coupled with nested sampling, which allows us to fully explore the complex parameter space. Neither MHD wind nor viscous models can reproduce the inferred system properties. Variable accretion models require extremely high initial disc masses and predict high-mass, low-accretion-rate systems that are not present in the observed sample. Instead, we find that both late-stage infall at a rate $\\sim 10^{-7}\\, M_\\odot$ yr$^{-1}$ over Myr time-scales and lower mm-continuum fluxes than canonically expected ($10^{-2}$ dust-to-gas ratio) are required to solve the lifetime problem. We review the limitations of our approach and discuss alternative solutions, including systemic errors in observed accretion rates. Whatever the solution may be it is clear that the Herbig lifetime problem is an important challenge for the field of planet formation.",
+      "published": "2026-12-08T17:10:14Z",
+      "authors": [
+        "Andrew J. Winter",
+        "Lucas M. Stapper",
+        "Miguel Vioque",
+        "Myriam Benisty",
+        "Alice S. Booth",
+        "Sierra L. Grant",
+        "Michiel R. Hogerheijde",
+        "Álvaro Ribas",
+        "Jonathan P. Williams",
+        "David J. Wilner"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13527v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13270v1",
+      "title": "Revisiting the maximum size of neutron star mountains",
+      "abstract": "The maximum non-axisymmetric deformation in neutron stars or the size of so-called ``mountains\", is among the crucial questions that determine the detectability of the resulting continuous gravitational wave emission. Previous studies derived important estimates for the maximum sustainable quadrupolar deformation within Newtonian and general relativistic frameworks, while more recent works rectified the boundary conditions at the fluid-elastic interfaces. Here, we revise the formation of mountains within a general relativistic framework using realistic crustal composition and equation of state, while ignoring the possible appearance of a nuclear-pasta mantle. Specifically, we introduce a novel approach that follows the progressive growth of yielded regions and consistently accounts for the evolving liquid-solid boundaries. This method enables us to determine the maximum sustainable deformation beyond the initial crustal fracture. The resulting ellipticities exceed previous estimates by more than two orders of magnitude, and can therefore modify the expected gravitational wave signal, improving the prospects for detection with next-generation instruments. We also demonstrate how future measurements could reveal valuable insights into the mechanisms responsible for mountain formation in neutron stars.",
+      "published": "2026-12-08T14:27:47Z",
+      "authors": [
+        "Rajesh Maiti",
+        "Nikolai Shchechilin",
+        "Nicolas Chamel",
+        "Debarati Chatterjee"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13270v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13197v1",
+      "title": "200 GHz Band Heterodyne Mixer Based on a Series-Connected Array of SIS Junctions for Radio Telescope and Atmospheric Radiometer",
+      "abstract": "A wideband and wide dynamic range heterodyne mixer receiver operating in the 200 GHz band was developed using a series-connected array of superconductor-insulator-superconductor (SIS) junctions, a multi-stage microstrip line (MSL), and a coplanar waveguide (CPW) impedance-matching circuit. The measured receiver noise temperature in the double-sideband mode, with an intermediate frequency range of 4--12 GHz, was below $\\sim$50 K for the target local oscillator (LO) frequency range of 192--238 GHz, and below $\\sim$100 K for the standard WR-4 waveguide range of 170--260 GHz. The minimum noise temperature was approximately 25 K at around 225 GHz, which is the most commonly used LO frequency for observing isotopologues carbon monoxide emission lines ($^{12}$CO, $^{13}$CO, and C$^{18}$O; $J$ = 2--1). The saturation level of the four-array junction mixer, corresponding to the input signal power, was measured using a newly developed gain compression measurement system based on the variable-load temperature method. The gain compression for 298 K blackbody radiation at an LO frequency of 225 GHz was estimated to be 1.0$\\pm$0.5\\%, which agrees with theoretical predictions. The newly developed SIS mixer was installed on a millimeter-wave atmospheric radiometer at Syowa Station, Antarctica, where it successfully detected multiple molecular emission lines in the 200 GHz band simultaneously.",
+      "published": "2026-12-08T13:48:30Z",
+      "authors": [
+        "Taku Nakajima",
+        "Chihaya Kato",
+        "Tomofumi Yamaguchi",
+        "Gemma Mizoguchi",
+        "Yumi Fujii",
+        "Naoki Akiyama",
+        "Kouta Zengyou",
+        "Ryusei Yoshimura",
+        "Kazuji Suzuki",
+        "Akira Mizuno",
+        "Yasunori Fujii",
+        "Shohei Ezaki",
+        "Akihira Miyachi",
+        "Takafumi Kojima",
+        "Wenlei Shan",
+        "Yoshinori Uzawa"
+      ],
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13197v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.13025v1",
+      "title": "TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2",
+      "abstract": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of $P_b=9.4883\\pm0.0003$ d and $P_c=9.4835\\pm0.0002$ d ($|P_{\\rm b}-P_{\\rm c}| = 0.0048\\pm0.0005~d$), radii of $R_{\\rm p,b}=2.8933^{+0.1147}_{-0.1167}\\,R_\\oplus$ and $R_{\\rm p,c}=3.2528^{+0.1194}_{-0.1230}\\,R_\\oplus$. Their phase separation is $174.96^\\circ$, placing the pair near opposition rather than in the classical L4/L5 Trojan points. Standard photometric and astrometric vetting disfavors several common false-positive scenarios. Dynamically, if the two signals were interpreted as two normal planets on two separate nearby orbits, the system would be dynamically implausible, with a mutual-Hill separation of only $Δ\\simeq0.011$, but is compatible with a near-opposition 1:1 co-orbital configuration. The estimated masses satisfy the Gascheau-Routh co-orbital stability criterion, and numerical co-orbital tests show that near-opposition, horseshoe-like configurations can remain coherent over the simulated baseline. TTV forecasts predict large, coherent, anti-correlated timing variations so long-baseline observations should reveal large anti-correlated transit-timing variations, while RV/Trojan phase-offset diagnostics are expected to have reduced sensitivity for a near-opposition configuration. We conclude that the EPIC 212700926 system is the first robust near-opposition horseshoe-like co-orbital candidate pair, requiring future TTV-aware photometric and phase-aware RV follow-up for confirmation.",
+      "published": "2026-12-08T11:59:03Z",
+      "authors": [
+        "D. del Ser",
+        "R. Martínez",
+        "O. Fors",
+        "C. Ziegler",
+        "J. Ou",
+        "R. Riddle",
+        "C. Baranec"
+      ],
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13025v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12843v1",
+      "title": "Probing the Epoch of Reionization by reconstructing the velocity contribution to the patchy kSZ signal from 21-cm maps",
+      "abstract": "Distinguishing between different reionization histories requires observables that are sensitive to the timing and morphology of the Epoch of Reionization (EoR). We present a method to reconstruct redshift-dependent line-of-sight velocity fields from the 21cm signal and use them to construct patchy kinematic Sunyaev--Zel'dovich (kSZ) maps that can be cross-correlated with kSZ tracers in CMB observations. Unlike approaches that square the kSZ field to remove velocity sign cancellations, our method preserves the velocity sign, enabling a field-level first-order cross-correlation. As reionization progresses, this cross-correlation changes sign when ionization fluctuations begin to dominate the 21cm signal. The evolution of the cross-correlator is sensitive to differences in EoR models. This proof-of-concept study demonstrates that 21cm-based kSZ reconstruction provides a promising avenue for probing the timing and duration of the EoR, exemplifying the value of cross-correlating 21cm with independent tracers.",
+      "published": "2026-12-08T09:58:34Z",
+      "authors": [
+        "Jelte Bottema",
+        "Saleem Zaroubi",
+        "P. Daniel Meerburg",
+        "Yin-Zhe Ma",
+        "Raghunath Ghara"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12843v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12685v1",
+      "title": "Comment on \"The dark companion of J0008+0128 need not be a supermassive neutron star\"",
+      "abstract": "Recently, Stevenson (2026) suggested that the dark companion of J0008+0128 need not be a supermassive neutron star. In this comment, we present a more comprehensive analysis of the masses of the visible star and the neutron star in J0008+0128. Based on the APOKASC-3 sample, we find that DistMass, as used by Stevenson (2026), systematically underestimates the masses of giants. Therefore, for an individual giant, the gravitational mass derived from well-calibrated atmospheric parameters is more reliable than the DistMass estimate. In addition, using the {\\it Gaia} DR4 epoch astrometry, we performed a joint fit of the astrometric and RV data, obtaining an inclination of $\\sim$94$^{\\rm o}$ and a neutron star mass of $1.7$--$2.5\\,M_{\\odot}$, with a best estimate of $2\\pm0.1\\,M_{\\odot}$. Consequently, J0008+0128 remains a strong candidate for hosting a supermassive neutron star.",
+      "published": "2026-12-08T08:01:52Z",
+      "authors": [
+        "Xinlin Zhao",
+        "Song Wang",
+        "Xiaohong Yang",
+        "Jifeng Liu"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12685v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12456v1",
+      "title": "First High-Sensitivity OH Measurements toward a Pulsar (PSR J1644$-$4559)",
+      "abstract": "We present the first high-sensitivity, high-velocity-resolution observations of the 1665 and 1667 MHz OH main lines toward a pulsar, PSR J1644$-$4559, using Murriyang, CSIRO's Parkes Radio Telescope. Pulsar phase-resolved spectroscopy (PPS) simultaneously provides pencil-beam optical-depth spectra ($σ_τ\\sim 4\\times10^{-3}$) and deep beam-averaged pulsar-off spectra ($σ_\\rm{T_{b}} \\sim 3$ mK). We decompose the optical-depth spectra into 13 components, resolving two known features into seven narrow components and revealing six new low-optical-depth components. Broad absorption in the pulsar-off spectrum against extended HII region emission is resolved into four components along the pulsar sight line, demonstrating subbeam structure in OH-bearing gas. Resolved components exhibit subsonic to mildly supersonic one-dimensional turbulent velocities relative to the cold neutral medium sound speed, whereas unresolved blends overestimate these by factors of 2-29. Comparison with interferometric OH optical-depth line widths measured against extended continuum sources suggests line blending remains significant at several tens of arcseconds. Departures from LTE in the OH excitation are common, with 54% of components deviating from the LTE 1667/1665 optical depth ratio of 1.8, and this ratio systematically decreases toward the inner Galaxy. In pulsar-off spectra, we detect broad OH emission ($Δv \\sim 20$ km/s) coincident with HI but without CO, implying N(H$_2$)$\\sim1.5\\times10^{21}$ cm$^{-2}$ and supporting a CO-dark molecular gas reservoir in the outer Galaxy. No comparable broad component appears in the inner Galaxy. OH emission at the local velocity without corresponding absorption toward the pulsar indicates warm ($T_{\\rm ex} \\gtrsim 19.8$ K) or clumpy OH gas. These results demonstrate PPS as a powerful probe of subbeam structure and molecular gas conditions.",
+      "published": "2026-12-08T04:37:18Z",
+      "authors": [
+        "Mengting Liu",
+        "Di Li",
+        "J. R. Dawson",
+        "Joel M. Weisberg",
+        "Michael P. Busch",
+        "Daniel R. Rybarczyk",
+        "George Hobbs",
+        "Donghui Quan",
+        "Chao-Wei Tsai",
+        "Thomas Bisbas"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12456v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12413v1",
+      "title": "Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry",
+      "abstract": "The inner regions of protoplanetary disks around Herbig stars, where dust sublimates, require the milliarcsecond resolution of near-infrared interferometry. Previous surveys concentrated on the best-studied Herbig stars, so much of the known population has no resolved constraint on its inner disk. We present a near-infrared interferometric survey of 13 Herbig stars whose inner disks had not been resolved before, characterising their sizes, morphologies and multiplicity, searching for resolved Br-gamma emission, and testing the size-luminosity relation of brighter Herbigs. Eleven targets (d = 268-465 pc) were observed with VLTI/GRAVITY in the K band (R ~ 500) and two with CHARA/MIRCX-MYSTIC. We modelled squared visibilities and closure phases with PMOIRED, derived companion detection limits, searched the acquisition images for wide companions, and modelled the Br-gamma line. All 13 targets are resolved, with R_in of 0.36-4.1 au across L ~ 4-240 L_sun. Most lie above the sublimation radius by factors of 3-20; for targets not fully resolved at our longest baseline the stellar flux fraction and disk size remain degenerate, so the sizes carry a model-dependent systematic. We resolve two close binaries and recover the wide Gaia companion of HD 287823 at 808 au; upper limits on the rest span 44-429 M_Jup. Br-gamma is resolved in HD 290770 and HD 37357, more compact than the continuum and, for HD 290770, inside the sublimation radius; both are strong accretors. We identify two transition disk candidates and detect a brightening of the inner disk of the dipper V1650 Ori, where the disk-to-star flux ratio rises by 2.8 while the optical photosphere stays unobscured. HIP 3401 is disk-dominated with a flat slope and compact size reminiscent of FUors. Establishing how far the emission exceeds the sublimation scale requires longer baselines that separate the stellar and circumstellar flux directly.",
+      "published": "2026-12-08T03:39:18Z",
+      "authors": [
+        "Anuroop Dasgupta",
+        "Aaron Labdon",
+        "Miguel Vioque",
+        "Abigail J. Frost",
+        "Evgenia Koumpia",
+        "John D. Monnier",
+        "Narsireddy Anugu",
+        "Tyler Gardner",
+        "Mayra Gutierrez",
+        "Noura Ibrahim",
+        "Stefan Kraus"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12413v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.12380v1",
+      "title": "Could You Hear a Compact-Binary Merger? An Audibility Map",
+      "abstract": "A gravitational wave (GW) can vibrate the inner ear directly via bone conduction (BC), without air to carry sound. I compare the GW tidal acceleration of the inner ear with the human BC hearing threshold, and map the distance and duration over which optimally oriented equal-mass binaries of $2-2000$ solar masses would be audible. The black-hole merger GW150914 would be audible out to about $0.7$ au and the neutron-star merger GW170817 to about $0.9$ au; black-hole binaries of roughly $2-70$ solar masses reach an estimated $0.5-4$ au. At these distances every merger is a click shorter than $0.1$ s. Closer in, light binaries become rising inspiral chirps, lasting about a second within $10^{-3}$ au. Mergers above $\\sim1200$ solar masses are infrasonic.",
+      "published": "2026-12-08T03:16:07Z",
+      "authors": [
+        "Andrew J. Steinmetz"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "gr-qc",
+        "physics.pop-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.12380v1",
+      "score": 0
+    }
+  ]
+}
