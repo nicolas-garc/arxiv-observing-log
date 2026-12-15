@@ -1,0 +1,296 @@
+{
+  "built_at": "2026-12-15T04:47:31Z",
+  "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.20959v1",
+      "title": "An Accreting 36 Minute White Dwarf--Hot Subdwarf Binary Discovered in a Periodicity Search of 1.64 Billion Gaia Photometric Time Series",
+      "abstract": "The release of Gaia DR4 epoch photometry enables a systematic search for ultracompact binaries across both hemispheres. We performed a GPU-accelerated Lomb-Scargle search of the $G$-band photometry of 1.64 billion sources, systematically probing periods down to 2 minutes. One of the most prominent new signals among sub-hour sources with pronounced unequal alternate minima, a signature of binarity, is Gaia J1310-5319, a white dwarf accreting from a hot subdwarf (sdO) donor in a 36.4 minute orbit. Magellan/MIKE spectroscopy reveals a helium-enriched donor with $T_{\\rm eff}\\approx50,000$ K and $K_1=449\\pm11$ km/s, and the Gaia light curve requires an accretion disk that eclipses the donor. The system resembles ZTF J2130+4420, but hosts a hotter donor, likely a helium-burning star. Joint modeling of the spectrum and light curve, tied to the Roche geometry, yields $M_{\\rm WD}=0.68\\pm0.04\\,M_\\odot$ and $M_{\\rm sdO}=0.46^{+0.05}_{-0.04}\\,M_\\odot$. Nearly 12 years of Gaia, ATLAS, and TESS photometry reveal that the orbit is decaying at $\\dot{P}=(-3.07\\pm0.35)\\times10^{-12}$ s/s, consistent with gravitational radiation alone. The search recovered 18 known ultracompact binaries, including 10 of 11 ZTF and ATLAS discoveries of this morphology, and no other new source of this kind is as conspicuous as Gaia J1310-5319. This suggests that synoptic surveys have revealed most eclipsing accreting white dwarf-hot subdwarf binaries brighter than $G\\approx18$, whose strongly unequal minima mark a disk eclipse of the luminous donor and make them easy to identify among the many sinusoidal signals.",
+      "published": "2026-12-13T16:47:29Z",
+      "authors": [
+        "Kevin B. Burdge",
+        "Aaron Householder"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20959v1",
+      "score": 17,
+      "ai_summary": "One of the most prominent new signals among sub-hour sources with pronounced unequal alternate minima, a signature of binarity, is Gaia J1310-5319, a white dwarf accreting from a hot subdwarf…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20790v1",
+      "title": "Long-term Multiwavelength Variability of the Luminous Radio-quiet Quasar PG 1416-129",
+      "abstract": "The origin of the compact broad-line region (BLR) of active galactic nuclei (AGNs) is still an open question. To address the issue, we investigate the long-term variability of the radio-quiet quasar PG~1416$-$129 using archival multiwavelength data together with our new spectroscopic and photometric monitoring observations from 2020 to 2025. Our spectral analysis enables us to reinforce the existence of an inner optically thin BLR with full width at half-maximum intensity $\\mathrm{(FWHM) \\approx 10^4\\ \\mathrm{km\\ s^{-1}}}$, along with an outer optically thick classical BLR ($\\mathrm{FWHM\\approx 10^3\\ \\mathrm{km\\ s^{-1}}}$) that is sensitive to the continuum from the ultraviolet to the X-rays over the past $\\sim$ 30 yr. PG~1416$-$129 is found to be distinct from the identified changing-look AGNs in the $Γ-{\\rm log}(L_{\\mathrm{X}}/L_{\\mathrm{Edd}})$ diagram, owing to its quite hard X-ray spectra in the high state. Explaining the hard X-ray spectra by additional disk reflection proposed by previous studies implies that the classical BLR in this system is generated in a zone partially photonionized by the hard X-ray photons emitted from the reflection.",
+      "published": "2026-12-13T14:05:23Z",
+      "authors": [
+        "Cheng Gao",
+        "Alexei V. Filippenko",
+        "Su Yao",
+        "WeiKang Zheng",
+        "Thomas G. Brink",
+        "Liangjun Chen",
+        "Dawei Xu",
+        "Jing Wang"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20790v1",
+      "score": 11,
+      "ai_summary": "To address the issue, we investigate the long-term variability of the radio-quiet quasar PG~1416$-$129 using archival multiwavelength data together with our new spectroscopic and photometric…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20928v1",
+      "title": "The Imprint of Star Formation Seen on Parsec-scale Molecular Gas Profiles in NGC 253",
+      "abstract": "The internal density structure of molecular clouds governs where, when, and how efficiently stars form, but has rarely been measured directly on few-parsec scales. Here, we present radial intensity profiles of 215 resolved molecular gas peaks in the nearby star-forming spiral NGC 253, measured from ALMA $^{12}$CO(2-1) observations at 7 pc resolution across a $1.4\\times5.6~\\mathrm{kpc}$ field in the disk. Stacking the background-subtracted profiles reveals a characteristic two-component form. The inner profile (with density power-law index $α_\\mathrm{in}=1.65^{+0.02}_{-0.05}$, underestimated by $\\lesssim$0.3 given opacity effects) matches predictions for self-gravitating collapse and sub-parsec scale observations, but steepens to $α_\\mathrm{out}\\approx2.7$ at larger radii. This steepening is largely geometric, as the stacked peaks reach an elongated aspect ratio of $q=2.4^{+0.1}_{-0.2}$ by $r=30$ pc, with a milder steepening along their major axes. To test how star formation and feedback reshape this structure, we compare the CO profiles to spatially matched VLT/MUSE H$α$ and JWST/MIRI 21$~μ$m imaging of the ionized and dusty interstellar medium (ISM), a combination previously not available beyond the Local Group at these scales. Peaks near H$α$ and 21$~μ$m emission are systematically brighter in CO at all radii, yet their normalized median profile shapes appear unchanged. Their degree of disruption, however, does vary: scatter, asymmetry, and elongation all increase modestly with H$α$ association, with similar but much weaker trends for 21$~μ$m. The imprint of star formation thus disturbs the regularity of these structures while leaving their median shape intact, with the 21$~μ$m vs. H$α$ contrast hinting at a sequence sampled from embedded to exposed star formation.",
+      "published": "2026-12-13T16:14:19Z",
+      "authors": [
+        "Elias K. Oakes",
+        "Christopher M. Faesi",
+        "Rebecca McClain",
+        "Adam K. Leroy",
+        "Erik Rosolowsky",
+        "Enrico Congiu",
+        "Annie Hughes",
+        "Amirnezam Amiri",
+        "Ashley T. Barnes",
+        "Frank Bigiel",
+        "Ryan Chown",
+        "Dario Colombo",
+        "Helena Faustino Vieira",
+        "Simon C. O. Glover",
+        "Kathryn Grasha",
+        "Eric Habjan",
+        "Hao He",
+        "Remy Indebetouw",
+        "Eric W. Koch",
+        "Sushma Kurapati",
+        "Sharon Meidt",
+        "Hsi-An Pan",
+        "Sophia K. Stuber",
+        "Thomas G. Williams"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20928v1",
+      "score": 10,
+      "ai_summary": "To test how star formation and feedback reshape this structure, we compare the CO profiles to spatially matched VLT/MUSE H$α$ and JWST/MIRI 21$~μ$m imaging of the ionized and dusty interstellar…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20660v1",
+      "title": "Frequency-resolved Lags in Continuum Reverberation Mapping of the Dwarf Seyfert galaxy NGC 4395",
+      "abstract": "Recent work has focused on X-ray to UV/Optical reverberation mapping of supermassive black holes (SMBHs) and measured the delay between these emission bands as a function of temporal frequency. The traditional cross-correlation method has been used to recover a single lag---the lag centroid. The Fourier-based method, however, has the ability to improve on the cross-correlation method by computing frequency-resolved lags, thereby separating the lags from different sized regions, for instance, reprocessing from a disk or continuum from the broad-line region (BLR). We report frequency-resolved lags for the intermediate-mass black hole (IMBH) candidate NGC\\,4395 using a maximum-likelihood approach. The observed lags follow a decreasing trend with increasing frequency, which cannot be described by the disk reprocessing model alone and requires an additional component at low frequencies. The cross-correlation lags previously reported are recovered in the lag-frequency spectra at frequencies below \\(0.1~\\mathrm{day^{-1}}\\) in the \\textit{Swift} UVW2, \\textit{U}, \\textit{B} and \\textit{V} bands. Furthermore, from simultaneous photometric monitoring, we find lags at frequencies below \\(50~\\mathrm{day^{-1}}\\) from HiPERCAM on the GTC in the \\(u_s, g_s, r_s, i_s, z_s\\) bands, and at frequencies below \\(7.32~\\mathrm{day^{-1}}\\) from the MuSCAT3 \\(griz\\) bands. The longer lags at low frequencies can be attributed to an additional reprocessor consistent with the BLR.",
+      "published": "2026-12-13T11:14:46Z",
+      "authors": [
+        "Samuzal Barua",
+        "Hengxiao Guo",
+        "Federico Vincentelli",
+        "Edward M. Cackett",
+        "Mouyuan Sun",
+        "Minfeng Gu",
+        "Wenwen Zuo",
+        "Jingbo Sun",
+        "Shu Wang",
+        "Jie Chen"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20660v1",
+      "score": 6,
+      "ai_summary": "Recent work has focused on X-ray to UV/Optical reverberation mapping of supermassive black holes (SMBHs) and measured the delay between these emission bands as a function of temporal frequency."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20950v1",
+      "title": "Controlled Simulation of Global 21-cm Signal Recovery Using SKA-Low Short-Spacing Interferometry",
+      "abstract": "We investigate the recovery of the sky-averaged 21-cm signal using short-spacing cross-correlations within a simulated 256-element Square Kilometre Array (SKA)-Low station. One day of drift-scan visibilities is generated using frequency-dependent Global Sky Model (GSM2016) skies and a numerical isolated-element SKA Log-periodic Antenna (SKALA) 4.1 beam. Selected short-baseline visibilities are projected onto the simulated response to a uniform sky, producing one monopole-equivalent temperature for each time sample, frequency channel, and co-polarisation product. Foreground and global-signal templates are then jointly fitted using generalised least squares. Matched-model simulations and Monte Carlo tests verify unbiased signal recovery and correctly propagated thermal uncertainties. Within the tested model family, a finite GLOBALEMU template bank relaxes the assumption of a uniquely known signal shape. Controlled tests show that foreground and beam modelling errors can strongly bias the recovered signal, that baseline-correlated noise requires covariance propagation, and that coherent additive contamination can mimic a global signal. These results provide a controlled reference analysis for assessing model-dependent systematics in short-spacing global-signal recovery.",
+      "published": "2026-12-13T16:38:44Z",
+      "authors": [
+        "Feiyu Zhao",
+        "Yanbin Yang",
+        "Quan Guo",
+        "Qian Zheng",
+        "Xiang-ping Wu"
+      ],
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20950v1",
+      "score": 5,
+      "ai_summary": "Matched-model simulations and Monte Carlo tests verify unbiased signal recovery and correctly propagated thermal uncertainties."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20585v1",
+      "title": "Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES). II. Nature, Nurture, and the Orbital Eccentricities of Super-Jupiters from DR4 Epoch Astrometry",
+      "abstract": "The orbital eccentricities of substellar companions retain a record of their formation and dynamical evolution. Radial velocity surveys have shown that, on average, eccentricities rise from Jupiter-mass planets to brown dwarfs, but few companions spanning the broad transition region between these populations have well-measured orbits at a few au. We present orbit fits to the Gaia DR4 epoch astrometry of 614 giant planets, 592 brown dwarfs, and 575 low-mass stars (0.8-120 $M_\\mathrm{Jup}$) orbiting G9-M1.5 dwarfs at $\\approx$1-4 au in the DR4 gold sample. We infer their eccentricity distributions with hierarchical Bayesian modeling and a selection function that emulates the Gaia detection criteria and accounts for eccentricity biases. The mean eccentricity rises from $μ_e \\approx 0.3$ at 1 $M_\\mathrm{Jup}$ to $\\approx$0.5 at 10-20 $M_\\mathrm{Jup}$, and to $\\approx$0.6 near a mass ratio of 0.02. Companions between 9 and 20 $M_\\mathrm{Jup}$ are more eccentric than those on either side of the brown dwarf desert, an excess more pronounced in mass ratio (4.5$σ$) than in mass (3.0$σ$). Near 20 $M_\\mathrm{Jup}$ and a mass ratio of 0.025, the eccentricity excess ends, the companion mass function drops into the brown dwarf desert, and host metallicity falls, which points to the upper end of disk-born companions. Above this mass, brown dwarfs and low-mass stars have indistinguishable eccentricity distributions ($μ_e \\approx 0.47$). This fits a picture in which the eccentricities of companions below about 20 $M_\\mathrm{Jup}$ reflect ''nurture''---the processes that excite them grow more effective with mass until the population of disk-born companions ends---whereas those of more massive companions reflect ''nature'' and are established during formation.",
+      "published": "2026-12-13T09:35:38Z",
+      "authors": [
+        "Brendan P. Bowler",
+        "Erik A. Petigura",
+        "Marvin Morgan",
+        "Judah Van Zandt",
+        "Jerry W. Xuan",
+        "Benjamin Fulton",
+        "Lauren I. Biddle",
+        "Jack Foley",
+        "Kyle Franson",
+        "Howard Isaacson",
+        "Rocio Kiman",
+        "Samuel W. Yee",
+        "Jingwen Zhang"
+      ],
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20585v1",
+      "score": 5,
+      "ai_summary": "We present orbit fits to the Gaia DR4 epoch astrometry of 614 giant planets, 592 brown dwarfs, and 575 low-mass stars (0.8-120 $M_\\mathrm{Jup}$) orbiting G9-M1.5 dwarfs at $\\approx$1-4 au in the…"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20807v1",
+      "title": "Shrink or Expand: Accretion Disk-Wind Driven Angular Momentum Loss Reshapes the Fate of Low-Mass X-ray Binaries",
+      "abstract": "Angular momentum loss (AML) governs the orbital evolution and final fate of low-mass X-ray binaries (LMXBs). Accretion disk winds, ubiquitous in accreting X-ray binaries, are expected to remove angular momentum far more efficiently than isotropic re-emission, yet their long-term evolutionary effects remain poorly quantified. We implement a physically motivated disk-wind AML prescription in MESA and perform systematic simulations of LMXB evolution. We show that disk-wind-enhanced AML systematically extends the bifurcation period and broadens the parameter space for ultra-compact X-ray binary (UCXB) formation. For binaries with initial periods above the canonical bifurcation threshold, disk-wind AML drives prominent orbital contraction and intensified mass transfer, in contrast to the orbital expansion predicted by standard models. This discrepancy naturally reproduces a population of binary pulsars with low-mass carbon-oxygen white dwarf companions and generates a non-monotonic turnover in the orbital period to helium white dwarf mass relation, a feature absent in standard frameworks. For systems below the bifurcation boundary, accelerated orbital decay enhances UCXB formation efficiency severalfold. Disk-wind-driven AML thus constitutes a critical, previously underappreciated mechanism reshaping LMXB evolutionary pathways and the demographics of Galactic binary pulsars.",
+      "published": "2026-12-13T14:25:45Z",
+      "authors": [
+        "Yun-Ning Fan",
+        "Xiang-Dong Li"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20807v1",
+      "score": 3
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20874v1",
+      "title": "XCAPE: A code for synthesizing thermal X-ray emission from unresolved radiative shocks in colliding-wind binaries",
+      "abstract": "In close massive binaries, shocks in the wind-collision region (WCR) may cool over distances smaller than the cells of 3D non-relativistic (magneto)hydrodynamic simulations, causing synthetic X-ray spectra to miss rapidly cooling plasma. We present XCAPE, a code that supplements grid-resolved emission with that from unresolved post-shock cooling layers (sub-grid emission). XCAPE identifies shocks along rays cast from the stars, divides them into surface elements, and models each cooling layer as a steady 1D flow out of electron--ion temperature and ionization equilibrium. It also accounts for absorption through the structured WCR. We validate the method against 1D and 2D calculations and two 3D O+O binaries, one adiabatic and one partially radiative. The cooling-layer model reproduces time-dependent 1D HD results within 1\\%, while shock elements recover the incoming kinetic power within $\\approx2\\%$. In strongly radiative 2D models, where the WCR collapses into a cold, dense shell only a few cells thick, grid emission vanishes, whereas sub-grid emission converges within 5\\%. For the adiabatic model, grid luminosity agrees with previous results within 2\\%, while unresolved outer-WCR shocks increase intrinsic emission by 66\\%. In the partially radiative model, luminosity decreases by 27--43\\% when the cell size is halved to the finest resolution. With post-shock temperatures near the X-ray band's lower edge, the count rate scales approximately as the 4.5th power of shock velocity. Overall, XCAPE robustly captures lightcurve feature phases and emitting/absorbing structures, but luminosity in this model remains uncertain by a factor $\\approx2$ owing to unconverged shock dynamics, shock-velocity estimates, and escape time.",
+      "published": "2026-12-13T15:30:16Z",
+      "authors": [
+        "S. Orlando",
+        "K. Anastasopoulou",
+        "I. Pillitteri",
+        "E. Flaccomio",
+        "M. Kopsacheili",
+        "O. Petruk",
+        "M. Guarcello"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20874v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20889v1",
+      "title": "Orbital Properties of PSR J2032+4127 and PSR J2108+4516 Revealed by Gaia DR4",
+      "abstract": "Gaia astrometry has proven to be a powerful tool for detecting dark companions in binary systems, but it has not yet been used to determine the orbital properties of pulsar binaries independently. We select 533 pulsars with available astrometric information from the ATNF Pulsar Catalogue and successfully cross-match 61 of them with Gaia DR4 sources. By fitting a 12-parameter Keplerian model to their astrometric data, we identify significant orbital signals in three pulsar binary systems, including one previously known system (i.e., PSR J1302-6350). This is the first direct detection of orbital motion in pulsar binaries through optical astrometry. By combining the mass functions derived from radio and $γ$-ray timing with those obtained from Gaia astrometry, we constrain the individual masses of the pulsars and their companions in the two newly identified systems. We obtain $M_p/M_{\\rm c}\\simeq2.0/13.6\\,M_\\odot$ for PSR~J2032$+$4127 and $2.5/16.1\\,M_\\odot$ for PSR~J2108$+$4516.",
+      "published": "2026-12-13T15:41:37Z",
+      "authors": [
+        "Xianjin Shen",
+        "Ying-Jie Li",
+        "Zehao Lin",
+        "Ye Xu",
+        "Dejian Liu",
+        "Yan Sun",
+        "Jingjing Li",
+        "Kangteng Chang",
+        "Yao Huang"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20889v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20845v1",
+      "title": "Localizing Two Nearby Tidal Disruption Events to within a Few Parsecs of Their Host Photometric Centers with the Hubble Space Telescope",
+      "abstract": "Recent discoveries of off-nuclear tidal disruption events (TDEs) raise the question of how closely flares that appear nuclear in ground-based images coincide with their host galaxy centers. We use two epochs of archival Hubble Space Telescope (HST) F606W imaging for each of two nearby TDEs, ASASSN-14ae ($z=0.0436$) and ASASSN-15oi ($z=0.0484$), to test this coincidence on parsec scales. We estimate each flare position from the early-epoch point source in a joint fit to both epochs and from the centroid of the fading emission in the difference image. The two positions differ by 0.75 mas for ASASSN-14ae and 0.98 mas for ASASSN-15oi. Relative to host centers measured from the stellar isophotes with the nuclei masked, the joint fit and difference image yield projected offsets of $5.90\\pm1.10$ and $6.11\\pm1.12$ pc for ASASSN-14ae, and $4.08\\pm0.83$ and $3.29\\pm0.84$ pc for ASASSN-15oi, respectively. Adopting the fitted inner Sérsic centers reduces the offset to about 2-3 pc for ASASSN-14ae and increases it to about 8 pc for ASASSN-15oi. The inferred offsets thus depend more on the choice of stellar center than on the method used to locate the flare, and whether either flare is displaced from its host's dynamical center remains uncertain. This HST pilot study illustrates how high-resolution imaging can test a nuclear classification on parsec scales. Wide-field multiband imaging from Euclid, the Nancy Grace Roman Space Telescope, and the Chinese Space Station Survey Telescope will extend this approach to systematically identify off-nuclear TDEs in larger samples.",
+      "published": "2026-12-13T15:00:42Z",
+      "authors": [
+        "Shuaiyi Li",
+        "Jiazheng Zhu",
+        "Ning Jiang",
+        "Zhen-Ya Zheng",
+        "Shuairu Zhu"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20845v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20828v1",
+      "title": "The Parametric Decay Instability vs. Wave Damping In Alfvénic Turbulence",
+      "abstract": "We study the evolution of Alfvén waves in the presence of MHD turbulence, which is susceptible to both the parametric decay instability (PDI) and nonlinear damping. Our results demonstrate that both the PDI growth and nonlinear turbulence damping contribute to the decay of injected mother- wave in the case of sub-Alfvénic turbulence with $M_A < 0.2$, while the contribution from PDI becomes negligible only for sufficiently high Alfvénic Mach numbers. We also find that both the growth rate and duration of PDI decrease almost linearly with increasing turbulence intensity. Furthermore, we investigate the influence on the reconfiguration of the background turbulence. Our results disclose substantial generation of fast modes alongside generation of slow modes, particularly in the case of continuous wave injection through the interaction with background turbulence.",
+      "published": "2026-12-13T14:44:21Z",
+      "authors": [
+        "Gustav Larsson",
+        "Huirong Yan"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.SR",
+        "physics.plasm-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20828v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20598v1",
+      "title": "Analytical sensitivity curves of unequal-arm time-delay interferometry",
+      "abstract": "Space-based gravitational-wave (GW) detectors use time-delay interferometry (TDI) to suppress laser frequency noise. The strain sensitivity of a TDI combination gives the equivalent GW strain of the remaining secondary noise. For three unequal arms we derive analytical expressions for the sky- and polarization-averaged tensor responses, secondary-noise power spectral densities (PSDs) and strain sensitivities of six families of first- and second-generation TDI combinations and their fixed $\\mathcal A,\\mathcal E,\\mathcal T$ channels. We use the stationary phase approximation and verify the responses by Monte Carlo integration. For second-generation TDI we derive low- and high-frequency corrections due to small arm-length variations. To test the conventional equal-arm approximation for LISA, Taiji and TianQin, we vary arms $12,23,31$ by $+0.1\\%,-0.5\\%,+0.8\\%$, respectively. For each detector we compare 18 combinations and the 16 channels that remain nonzero for equal arms. Over $0.1$--$1\\,\\mathrm{Hz}$ the normalized root-mean-square error in the strain PSD exceeds $10\\%$ in 59 of 102 comparisons. For the Michelson $\\mathcal T_2$ channel the error exceeds $47\\%$ for all three detectors. Over $10^{-4}$--$0.1\\,\\mathrm{Hz}$ the error is $96.92\\%$--$100\\%$ for the $\\mathcal T_2$ channels and symmetric Sagnac combinations and $0.19\\%$--$1.01\\%$ otherwise. At $1\\,\\mathrm{mHz}$ the LISA Michelson $\\mathcal T_2$ strain sensitivity falls to $1/801$ of its equal-arm value, yet the optimal Michelson strain sensitivity changes by only $0.12\\%$. Neglecting noise cross-spectra overestimates the root-mean-square signal-to-noise ratio of a monochromatic GW at this frequency by $20.11\\%$--$22.50\\%$ across the three detectors. These results help predict the detectability of GW sources and their contribution to channels used to monitor instrumental noise.",
+      "published": "2026-12-13T09:50:33Z",
+      "authors": [
+        "Chunyu Zhang"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20598v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20592v1",
+      "title": "Viscous and Ohmic dissipation, heat conduction and magnetic induction in relativistic helical shear flows: A Taylor-Couette problem motivated by jet shear layers",
+      "abstract": "The special-relativistic Taylor-Couette problem with radial heat conduction is extended to helical flow, in which a viscous fluid between two coaxial interfaces both rotates and moves along the axis, as in an idealized shear layer between the spine and the sheath of a relativistic jet. In the Eckart frame, three Killing vectors give constant radial fluxes of energy, angular momentum and axial momentum, and elimination of the heat flux leaves velocity equations with a single power of the total Lorentz factor. The viscous heating contains a mixed term in the two shear rates. For axial shear with equal interface temperatures the problem is solved in closed form. In a fiducial case the angular-momentum flux is $2.63$ times its classical value, mostly through time dilation of the laboratory-frame rotation, and the dissipated mechanical power exceeds the sum of the separate rotational and axial values by $32\\%$. If the fluid is an electrical conductor in an external magnetic field and the axial electric field vanishes, only a radial field component couples to the flow. It brakes the axial motion and, in a layer without net axial current, redistributes angular momentum without exerting a net torque. Magnetic induction leaves the nonrelativistic solution unchanged and alters the forces at order $v^2/c^2$.",
+      "published": "2026-12-13T09:46:44Z",
+      "authors": [
+        "Ani Gelekva"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "physics.flu-dyn",
+        "physics.plasm-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20592v1",
+      "score": 0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.20586v1",
+      "title": "Relativistic viscous shear and heat conduction in neutron-star boundary layers: Killing-flux formulation and benchmarks",
+      "abstract": "A covariant formulation of viscous shear and radial heat transport is developed for the equatorial boundary layer of a weakly magnetized, non-rotating neutron star in Schwarzschild spacetime. The radial Killing fluxes of energy and angular momentum are written for finite inflow with the complete Eckart heat vector. Since at fixed radius only rotation confines the gas toward the equator, the scale height diverges as the angular velocity vanishes, and a thin one-zone description fails next to the star. A reduced finite-inflow problem with $α$ viscosity is solved with the complete radial momentum balance. The determinant of its derivative system is obtained in closed form and vanishes only for zero inflow, so that no sonic condition arises, and the relativistic solution reduces to the Newtonian one with corrections linear in the compactness. With an isotropic viscosity the normal viscous stresses reduce the computed width by about one third. The relativistic layer is hotter for all closures and surface thermal conditions tested, whereas the sign of the width difference depends on the surface condition.",
+      "published": "2026-12-13T09:36:40Z",
+      "authors": [
+        "Ani Gelekva"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "gr-qc",
+        "physics.flu-dyn"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.20586v1",
+      "score": 0
+    }
+  ]
+}
