@@ -1,0 +1,270 @@
+{
+  "built_at": "2026-12-28T18:49:11Z",
+  "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.41239v1",
+      "title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
+      "abstract": "We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries. The systems' orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Using archival astrometry, mostly from ground-based surveys, we detect the motion predicted by Gaia in nine systems at high significance and tighten orbital constraints on the remaining three. Our joint fits yield $3σ$ lower limits of $3.2$--$18.9\\,M_\\odot$ on the masses of the unseen companions. With Gaia alone, these limits exceed $3\\,M_\\odot$ for only six systems. The sample includes a hierarchical triple and two red giants at $\\simeq 9$ kpc. Although we imposed no cuts on metallicity or kinematics, seven of the 10 nondegenerate companion stars have $\\mathrm{[Fe/H]}\\lesssim -1$ and likely belong to the stellar halo. The four highest BH mass estimates (posterior medians of $32$--$41\\,M_\\odot$) all come from this group, though three remain sensitive to the adopted distances. The sample includes two new white dwarf (WD) + BH binaries at distances of 167 and 418 pc, for which archival astrometry raises the $3σ$ lower limits on the companion masses from below $1\\,M_\\odot$ to 5.1 and $4.8\\,M_\\odot$. The three nearest known BHs now all have WD companions. Simulations of our search suggest that WDs are $\\sim 50$ times as likely as FGK stars to have a BH companion with an orbital period between 100 d and 20 yr, and $\\gtrsim 250$ times as likely as M dwarfs. Our results demonstrate that existing ground-based imaging can extend the sensitivity of Gaia BH searches to orbital periods of decades.",
+      "published": "2026-12-24T16:44:51Z",
+      "authors": [
+        "Kareem El-Badry",
+        "Hans-Walter Rix",
+        "Samuel Whitebook",
+        "Cheyanne Shariat",
+        "Casey Y. Lam",
+        "Joshua D. Simon",
+        "Leonardo Betancourt",
+        "Kevin B. Burdge",
+        "Maude Gull",
+        "Jessica R. Lu",
+        "Laurent Mahy",
+        "Tsevi Mazeh",
+        "Geoffrey Mo",
+        "Johanna Müller-Horn",
+        "Pranav Nagarajan",
+        "Ben Pennell",
+        "Dominick Rowan",
+        "Sahar Shahaf",
+        "Mitchel Stoop",
+        "Natsuko Yamaguchi"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41239v1",
+      "score": 12,
+      "ai_summary": "Although we imposed no cuts on metallicity or kinematics, seven of the 10 nondegenerate companion stars have $\\mathrm{[Fe/H]}\\lesssim -1$ and likely belong to the stellar halo."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41350v1",
+      "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+      "abstract": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation. We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties. The star is about 3.6 mag fainter than the luminous primary in the Gaia catalog. Gaia flags its astrometry as unreliable, but the star is visible in individual DR4 epoch images. We fit both stars in the epoch images of the primary to measure their along-scan separation in each of 65 transits. We combine these measurements with the orbit of the primary and a resolved Euclid VIS image to determine the relative motion of the tertiary. The proper motion of the tertiary relative to the binary barycenter is $(-0.1 \\pm 0.8, -1.4 \\pm 0.9)$ mas yr$^{-1}$, consistent with zero and compatible with a bound orbit. The photometry of the tertiary is consistent with a low-mass, metal-poor main-sequence star at the distance of the binary. The small angular separation and the common proper motion of the two stars along an unusual Galactic trajectory strongly favor a physical association. The tertiary is most likely bound, at a projected separation of about 400 au, making the system a hierarchical triple. The proper motion and parallax alone imply halo-like kinematics. The system resembles Gaia BH3 in its high black-hole mass, its metal-poor luminous companion and its Galactic motion. We show that Gaia epoch images can recover the relative motion of close companions even when blending compromises their catalog astrometry.",
+      "published": "2026-12-24T18:04:56Z",
+      "authors": [
+        "S. Shahaf",
+        "K. El-Badry",
+        "H. -W. Rix",
+        "L. Betancourt",
+        "M. Fouesneau",
+        "C. Lam",
+        "J. Li",
+        "K. Maltsev",
+        "J. Müller-Horn",
+        "B. Pennell",
+        "D. Rowan",
+        "C. Shariat",
+        "M. Stoop"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41350v1",
+      "score": 8,
+      "ai_summary": "The proper motion and parallax alone imply halo-like kinematics."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41431v1",
+      "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+      "abstract": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC data at 4.55$\\pm$0.15 mHz (QPO1) and 7.8$\\pm$0.4 mHz (QPO2). I find a corresponding QPO in the simultaneous OM data (optical B-band) at 4.9$\\pm$0.4 mHz and its second harmonic at 10.3$\\pm$0.3 mHz which is comparatively stronger. I show that the significance of these detections are above 3$σ$. The broadband noise can be modeled with Lorentzians as in other X-ray binaries with a broad component in the X-rays and the optical B-band besides the detected narrow QPO components. I suggest the QPOs are a result of perturbation of the inner advective hot flow torus (Balman et al. 2024) via interaction/impact of stream-overflow from L1, causing the torus to precess and oscillate. I calculate a range of 1.57-1.81 for the possible resonances between the two X-ray QPOs using errors at 90% confidence level on the central frequencies. Such mHz QPOs are too slow to be originating from an X-ray emitting standard boundary layer and thus consistent with the inferred existence of advective hot flow torus and perturbation of it by the stream-overflow from L1. It is possible that some of the similar mHz QPOs found in the low hard states of black hole Low-Mass X-ray Binaries, may be created in a similar mechanism.",
+      "published": "2026-12-24T18:55:37Z",
+      "authors": [
+        "Şölen Balman"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41431v1",
+      "score": 7,
+      "ai_summary": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41196v1",
+      "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
+      "abstract": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry. The vacuum alignment of a single complex scalar triplet generates the dark photon mass and preserves two independent $Z_2$ parities that stabilize two distinct dark matter components. The $A_4$ scalar sector generates a symmetry-protected mass splitting that sets the characteristic recoil energy, while the weakly gauged $U(1)_D$ sector controls the nuclear scattering strength through dark photon kinetic mixing. Higgs portal couplings of order $10^{-3}$ or smaller suppress elastic scattering while retaining appreciable exothermic signals. The thermal relic abundance is mainly determined by $χχ\\to VV$ and $χχ\\to h_2h_2$ in the region of interest, while annihilation into Standard Model particles is strongly suppressed. We combine the relic abundance requirement with ATLAS Higgs measurements, LZ recoil constraints, BaBar dark photon searches and approximate INTEGRAL/SPI limits on the photon signal from $s_j\\to a_j+3γ$. For an assumed high-energy sideband acceptance of 0.96, the largest expected event count $N_C^{\\max}$ in the $225$--$271~\\mathrm{keV}$ window is 0.804 among the scanned points. Those yielding $N_C^{\\max}\\geq0.5$ span dark matter masses $m_χ\\simeq71$--$106~\\mathrm{GeV}$ and mass splittings $δ\\simeq783$--$865~\\mathrm{keV}$.",
+      "published": "2026-12-24T16:12:32Z",
+      "authors": [
+        "An Liu",
+        "Hong-Hao Zhang"
+      ],
+      "cats": [
+        "hep-ph",
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41196v1",
+      "score": 7,
+      "ai_summary": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41144v1",
+      "title": "Thermodynamic and dynamical instability of the Canfora-Maeda black hole",
+      "abstract": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere. Its small black holes have positive heat capacity, which has been read as a sign of local thermodynamic stability. We show that, in unbounded space, these black holes are neither thermodynamically nor dynamically stable, for every coupling and horizon size. Linear radial pion perturbations decouple from the metric and see a potential that is negative everywhere outside the horizon, so a tilt of the profile off the equator grows in time. The same tilt lowers the mass at fixed horizon area, without bound as the tilted region grows. The instability does not rely on the asymptotic region: a reflecting wall at $2.305$ horizon radii, which holds the profile on the equator, already traps a growing mode, and no smaller constant serves the whole family. The heat capacity misses the instability because it measures the curvature of the Euclidean action only along the family of solutions. In a cavity, the Hessian of the reduced action splits into a family part, fixed by the cavity heat capacity $C_R$, and the radial pulsation operator. Hence, in the spherical hedgehog sector the number of static canonical negative modes equals the number of growing modes, plus one when $C_R<0$. A positive $C_R$ is thus necessary but not sufficient for canonical stability, and its sign does not decide dynamical stability. As the cavity grows, $C_R$ tends to the heat capacity $C=dE/dT$ used in the literature, while the growing modes multiply without bound. A positive $C$ therefore does not certify stability.",
+      "published": "2026-12-24T15:40:08Z",
+      "authors": [
+        "Jose F. Rodriguez-Ruiz",
+        "L. M. Becerra"
+      ],
+      "cats": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-th"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41144v1",
+      "score": 7,
+      "ai_summary": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41266v1",
+      "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+      "abstract": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation. In cool-core galaxy clusters, part of the lepton kinetic energy is transferred to the hot gas by Coulomb collisions. We examine how much of this heating is allowed by the observed X-ray cooling luminosity. We calculate the complete final-state lepton emission with BlackHawk and Hazma, use shell-dependent cooling emissivities from ACCEPT, and model PBH injection with dark-matter rather than total-mass profiles. Lepton escape is estimated using a local diffusion timescale. For 22 systems, assuming Navarro-Frenk-White dark-matter profiles, a 2 kpc aperture and transport boundary, and energy-independent diffusion with $D_0=10^{27}\\,\\mathrm{cm^2\\,s^{-1}}$, the upper limit at $M_{\\rm PBH}=10^{15}$ g is $f_{\\rm PBH}\\simeq1.1\\times10^{-5}$. The exact primary Hawking spectrum yields 4-7 times more deposited power than the analytic approximation, owing to low-energy electrons and positrons underrepresented by that approximation. Decays of unstable Hawking products add a smaller contribution at lower PBH masses. Line emission raises the cooling luminosities by factors of 1.8-4.7 relative to free-free cooling. The hydrostatic total-density approximation used previously can give an unphysical negative dark-matter residual after baryon subtraction. The limits vary by factors of several between published central halo profiles, and more strongly when $D_0$ is varied from $10^{26}$ to $10^{30}\\,\\mathrm{cm^2\\,s^{-1}}$, as lepton escape becomes important. Changing the aperture between 1 and 10 kpc has a smaller, mass-dependent effect. These are limits for the stated assumptions, not statistical confidence intervals. They are weaker than the leading Galactic bounds but provide an independent test of PBH heating in extragalactic gas.",
+      "published": "2026-12-24T17:07:13Z",
+      "authors": [
+        "Ramananda Santra",
+        "Samik Mitra"
+      ],
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41266v1",
+      "score": 6,
+      "ai_summary": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation."
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41341v1",
+      "title": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
+      "abstract": "The neutral hydrogen (H I) 21-cm line is a powerful tracer of the physical properties of the neutral interstellar medium (ISM) in both the Milky Way and external galaxies. Joint H I emission-absorption studies, combining absorption measurements toward background quasars with corresponding emission spectra, provide valuable constraints on the physical conditions of the neutral ISM. However, differences in angular resolution between emission and absorption observations can introduce beam-dilution effects, potentially biasing the derived properties of individual gas components, particularly those associated with small-scale structures. In this work, we use realistic models of turbulent velocity, density, and temperature fields to generate synthetic H I emission-absorption spectra and investigate how spatial resolution and beam dilution affect the linewidth-size relation. We find that spatial resolution and beam dilution can significantly alter the derived properties of small-scale gas components, consequently affecting the linewidth-size relation at smaller length scales commonly observed in current H I emission-absorption studies. Similar effects related to limited spatial resolution may also be present in studies using other tracers, suggesting that spatial resolution could be a broader concern when interpreting the observed linewidth-size relation. Our results highlight the importance of obtaining H I emission observations at angular resolutions comparable to those of background continuum sources to mitigate beam dilution. Future observations with the Square Kilometre Array (SKA) or next-generation Very Large Array (ngVLA) may help overcome this limitation and provide more reliable measurements of the physical properties and turbulent structure of the neutral ISM.",
+      "published": "2026-12-24T18:00:14Z",
+      "authors": [
+        "Atanu Koley"
+      ],
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41341v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41336v1",
+      "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+      "abstract": "IceCube, the world's largest neutrino observatory, has been continuously collecting data since its completion in 2011. We present preliminary results on the diffuse astrophysical neutrino flavor composition using 13 years of IceCube double cascade data, combined with 8.2 years of through-going tracks and 10.5 years of single cascades. The analysis aims to tag tau neutrino ($ν_τ$) charged-current interactions by exploiting the characteristic double-cascade topology arising from tau production and decay in cascade events. By applying optimized quality cuts and Boosted Decision Trees, the muon- and electron-neutrino backgrounds of atmospheric and astrophysical origin in the pre-filtered contained cascade sample are significantly reduced, achieving an expected $ν_τ$ purity of 90% in the final candidate sample. Using updated optical ice models in the simulation and reconstruction framework, we achieve a 2 m resolution for tau decay length in candidate double-cascade events with decay lengths greater than 10 m and reconstructed total energies above 30 TeV. We identify six $ν_τ$ candidates in 13 years of double cascade data, in agreement with Monte Carlo simulations. Two of them were previously identified in other IceCube tau neutrino searches. Our results strengthen constraints on the $ν_τ$ component at Earth and provide insight into astrophysical neutrino production mechanisms.",
+      "published": "2026-12-24T17:58:25Z",
+      "authors": [
+        "Zheyang Chen",
+        "Zelong Zhang",
+        "Joanna Kiryluk",
+        "for the IceCube Collaboration"
+      ],
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41336v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41210v1",
+      "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+      "abstract": "PG 0812+482 is a pulsating hot subdwarf B (sdB) star in a wide, near-circular Gaia DR4 astrometric orbit ($P = 1003.89 \\pm 5.27\\,\\mathrm{d}$, $e < 0.107$). Combining the DR4 orbit and bias-corrected parallax with broadband optical-mid-infrared photometry yields a high astrometric mass function ($f_{\\mathrm{ast}} = 0.826^{+0.107}_{-0.091}\\,M_{\\odot}$) and a spectral energy distribution (SED) radius $R_1 = 0.1994^{+0.0084}_{-0.0078}\\,R_{\\odot}$. The SED shows no infrared excess, ruling out single or multiple main-sequence companions massive enough to explain the orbit and implying a compact companion. Across published surface gravities ($\\log g = 5.13$-$5.50$), the median companion mass spans $M_2 = 1.14$-$1.44\\,M_{\\odot}$. Core helium burning disfavors the lowest gravities, and the stable Roche-lobe overflow (RLOF) core-mass-period relation at $1004\\,\\mathrm{d}$ points to the highest ($\\log g = 5.50$), giving $M_1 = 0.459^{+0.067}_{-0.058}\\,M_{\\odot}$ and $M_2 = 1.439^{+0.171}_{-0.148}\\,M_{\\odot}$ at the canonical neutron-star mass. MESA models reproduce the observed sdB parameters, surface helium, and orbit through stable RLOF from a $\\sim 1.9$-$2.0\\,M_{\\odot}$ donor followed by a post-detachment helium flash, making PG 0812+482 a promising wide sdB+neutron-star candidate. An ultramassive ($\\sim 1.35\\,M_{\\odot}$) white dwarf remains allowed within $1σ$, and omitting the tentative DR4 parallax-bias correction would raise $M_2$. High-S/N blue-optical spectroscopy and targeted radial-velocity monitoring can test the gravity scale and the parallax zero point.",
+      "published": "2026-12-24T16:25:12Z",
+      "authors": [
+        "You Wu",
+        "Jiao Li",
+        "Hai-Liang Chen",
+        "Changqing Luo",
+        "Chao Liu"
+      ],
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41210v1",
+      "score": 2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41389v1",
+      "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+      "abstract": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bispectrum whose terms can be evaluated without numerical integration. This formula covers all the momentum-triangles with nonzero sides for arbitrary masses and chemical potentials, including the folded configuration and squeezed limit as special cases. We demonstrate analytically that the bispectrum can be substantially enhanced at comparable momenta relative to the squeezed limit. We further extract the analytic background and the oscillatory Cosmological Collider (CC) signals for the full shape of momentum triangles in large-chemical-potential and small-mass limits. We identify oscillatory CC signals along three directions in the full shape function, which contains substantially richer information than the squeezed limit.",
+      "published": "2026-12-24T18:32:53Z",
+      "authors": [
+        "Jingtao You",
+        "Linghao Song",
+        "Hong-Jian He",
+        "Xingang Chen",
+        "Yi Wang"
+      ],
+      "cats": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41389v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41385v1",
+      "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+      "abstract": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gaia DR4 data covering the first flare and its precursor. We study the colour evolution, timescales and characteristics of the transient in the context of reported relations for repeating events. Results. We estimate the new flare to be near peak. The flare is significantly brighter and longer than the previous ones. It shows a bump in its rise that shows similarities with the first flare's precursor. Its regular recurrence time and average rise time align it with the estimated relations. It shows a similar correlation between timescales and black hole mass as other repeating TDE candidates. Conclusions. We strongly encourage continued monitoring and analysis of this remarkable event as it could help understand the true nature of repeating flares. If this flare is not the last one, given the calculated recurrence time, a fourth flare will appear in July 2030.",
+      "published": "2026-12-24T18:31:55Z",
+      "authors": [
+        "E. Concepción",
+        "J. Majumdar",
+        "T. Petrushevska",
+        "P. J. Pessi",
+        "M. Gromadzki",
+        "Ł. Wyrzykowski",
+        "T. Jankovič",
+        "P. J. Mikołajczyk",
+        "G. Damljanovic",
+        "S. Fişek",
+        "F. Genç",
+        "A. Popowicz",
+        "A. J. Pucek",
+        "M. Stojanovic",
+        "Y. Stsefanenka"
+      ],
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41385v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41105v1",
+      "title": "A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors",
+      "abstract": "We investigate a macroscopic thermodynamic representation of dark energy motivated by the effective chemical potential in nonextensive statistics. In a physical FLRW volume, the first law maps the evolution of $ξ_q$ exactly onto the perfect fluid continuity equation. Assuming a constant reduced effective chemical potential and temperature inversely proportional to the scale factor, we bound the logarithmic departure from the cosmological constant trajectory. We compare $Λ$CDM with its nested $α$CDM and $αβ$CDM extensions, including photons and a minimal massive neutrino sector. Our Baseline combines cosmic chronometers, Pantheon+ supernovae and DESI DR2 BAO with a free sound horizon. We also include correlated Planck 2018 distance priors in a second analysis. Both analytically marginalize the supernova absolute magnitude. Baseline moderately favors $α$CDM, with $α=-0.401^{+0.132}_{-0.128}$ and $Δ\\ln Z=1.49\\pm0.31$, without requiring $β$. With Planck distance priors, $αβ$CDM yields $α=-0.708\\pm0.221$, $β=1.354^{+0.534}_{-0.524}$, $Δχ^2_{\\rm MAP}=11.32$ (nominally $2.92σ$), $Δ{\\rm DIC}=-6.98$ and $Δ\\ln Z=0.60\\pm0.39$ relative to $Λ$CDM. Fiducial estimates span 0.60 to 1.21 and agree within numerical errors. With the same compressed likelihood, CPL reaches a nominal $3.08σ$ and $Δ{\\rm DIC}=-8.77$. Within $αβ$CDM, adding Planck distance priors raises the posterior probability of a phantom crossing at positive redshift from $71.6\\%$ to $99.2\\%$, with $z_{\\rm cross}=0.353^{+0.127}_{-0.068}$ conditional on crossing. Parameter estimates remain stable under repeated sampling and wider priors. With Planck, freeing $β$ increases $\\ln Z$ by 1.86 to 2.28 across prior widths. Neither extension is decisively favored over $Λ$CDM.",
+      "published": "2026-12-24T15:15:26Z",
+      "authors": [
+        "Lázaro L. Sales",
+        "Amilcar R. Queiroz",
+        "K. E. L. de Farias",
+        "Bruno W. N. Ribeiro"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41105v1",
+      "score": 1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41327v1",
+      "title": "Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration",
+      "abstract": "The physical origin of primordial inflation and its possible connection to late-time cosmic acceleration remain fundamental open questions. We propose that the nonlocal coherence energy of a single ultralight scalar field can drive both epochs of accelerated expansion. The coherence energy density is proportional to the product of the scalar-field variance and the coherence volume. As the Hubble rate decreases, the growth of the coherence volume can trigger inflation. However, if the variance follows a single power law compatible with late-time acceleration, the coherence fraction must grow during decelerated expansion, obstructing the transition to a sustained radiation-dominated era. We use DESI DR2 baryon acoustic oscillation measurements and supernova distances to constrain the required departure from this power law. If deceleration persists from the end of inflation until the Universe cools to 1 MeV, the variance at exit must exceed its late-time extrapolation by more than 57 orders of magnitude within the parameter ranges considered. In our phenomenological model, thermal dissipation grows more efficient relative to cosmic expansion and ends inflation by transferring coherence energy to radiation. Dissipation then weakens as the Universe cools further. In a calibrated solution, the negative pressure of the coherence component sustains inflation for 1.19 e-folds after radiation overtakes coherence in energy density. Inflation ends when the radiation fraction reaches 69.2%. The surviving coherence energy subsequently drives late-time acceleration.",
+      "published": "2026-12-24T17:51:12Z",
+      "authors": [
+        "Zhicheng He",
+        "Bo Wang",
+        "Youhua Xu"
+      ],
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41327v1",
+      "score": 0
+    }
+  ]
+}
